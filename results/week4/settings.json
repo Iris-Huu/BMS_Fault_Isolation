@@ -1,0 +1,14 @@
+{
+  "seed": 20261130,
+  "requested_repeats": 1,
+  "calibration": "Cycle_3",
+  "evaluation": [
+    "UDDS",
+    "US06",
+    "Trise_pause"
+  ],
+  "sample_s": 1,
+  "warmup_s": 60,
+  "isolation_wait_s": 300,
+  "baseline_note": "voltage_soc_ekf estimates a SOC correction with frozen RC polarization"
+}

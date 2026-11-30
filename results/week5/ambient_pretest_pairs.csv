@@ -1,0 +1,8 @@
+temperature_c,cycle,source,cell_tail_c,chamber_tail_c,cell_minus_chamber_c,chamber_samples,cell_tail_range_c
+25,Cycle_4,data\raw\Panasonic_18650PF\Panasonic 18650PF Data\25degC\Charges and Pauses\03-19-17_13.32 3406_Pause4.mat,25.61949,25.0,0.619489999999999,11,0.02242000000000033
+25,US06,data\raw\Panasonic_18650PF\Panasonic 18650PF Data\25degC\Charges and Pauses\03-20-17_00.44 3415_Pause1.mat,25.6307,25.0,0.6307000000000009,11,0.02242000000000033
+25,UDDS,data\raw\Panasonic_18650PF\Panasonic 18650PF Data\25degC\Charges and Pauses\03-20-17_23.30 3416_Pause3.mat,25.6307,25.0,0.6307000000000009,11,0.02242000000000033
+10,Cycle_2,data\raw\Panasonic_18650PF\10degC\Charges and Pauses\03-28-17_17.19 3423_Pause2.mat,10.559206,,,0,0.22005866666666662
+10,Cycle_3,data\raw\Panasonic_18650PF\10degC\Charges and Pauses\04-05-17_16.05 3423_Pause3.mat,10.536038666666666,,,0,0.011583666666666659
+10,US06,data\raw\Panasonic_18650PF\10degC\Charges and Pauses\04-06-17_03.32 3423_Pause5.mat,10.767681,,,0,0.011583666666666659
+0,US06,data\raw\Panasonic_18650PF\0degC\Charges and Pauses\06-02-17_02.59 3686_Pause5.mat,0.5508556,,,0,0.21508960000000021

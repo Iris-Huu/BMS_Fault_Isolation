@@ -1,0 +1,63 @@
+{
+  "execution": "one independently seeded batch per temperature",
+  "temperature_batches": {
+    "0 C": {
+      "seed": 20261130,
+      "requested_repeats": 20,
+      "calibration": "Cycle_3",
+      "evaluation": [
+        "UDDS",
+        "US06",
+        "Trise_pause"
+      ],
+      "sample_s": 1,
+      "scoring_warmup_s": 60,
+      "injection_pre_roll_s": 300,
+      "isolation_wait_s": 300,
+      "onset_grid": "30 s, refined to 1 s if fewer eligible starts than repeats",
+      "baseline_note": "voltage_soc_ekf estimates a SOC correction with frozen RC polarization"
+    },
+    "10 C": {
+      "seed": 20261130,
+      "requested_repeats": 20,
+      "calibration": "Cycle_3",
+      "evaluation": [
+        "UDDS",
+        "US06",
+        "Trise_pause"
+      ],
+      "sample_s": 1,
+      "warmup_s": 60,
+      "isolation_wait_s": 300,
+      "baseline_note": "voltage_soc_ekf estimates a SOC correction with frozen RC polarization"
+    },
+    "25 C US06": {
+      "seed": 20261130,
+      "requested_repeats": 20,
+      "calibration": "Cycle_3",
+      "evaluation": [
+        "UDDS",
+        "US06",
+        "Trise_pause"
+      ],
+      "sample_s": 1,
+      "warmup_s": 60,
+      "isolation_wait_s": 300,
+      "baseline_note": "voltage_soc_ekf estimates a SOC correction with frozen RC polarization"
+    },
+    "25 C UDDS": {
+      "seed": 20261130,
+      "requested_repeats": 20,
+      "calibration": "Cycle_3",
+      "evaluation": [
+        "UDDS"
+      ],
+      "sample_s": 1,
+      "scoring_warmup_s": 60,
+      "injection_pre_roll_s": 300,
+      "isolation_wait_s": 300,
+      "onset_grid": "30 s, refined to 1 s if fewer eligible starts than repeats",
+      "baseline_note": "voltage_soc_ekf estimates a SOC correction with frozen RC polarization"
+    }
+  }
+}

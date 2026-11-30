@@ -1,0 +1,5 @@
+cycle,temperature_c,predicted_boundary_ohm,largest_tested_at_90pct_ohm,minimum_trials_per_resistance
+Trise_pause,10,101.94421942720665,,20
+UDDS,0,99.2649065158662,,20
+UDDS,10,81.52300430299799,,20
+UDDS,25,100.44630143531447,,20
