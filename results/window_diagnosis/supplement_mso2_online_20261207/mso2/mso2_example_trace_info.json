@@ -1,0 +1,78 @@
+{
+  "part": 6,
+  "onset_s": 23946.0,
+  "window_s": 3600,
+  "purpose": "raw diagnostic trace only; do not treat domain-invalid inversions as valid performance",
+  "case_domain_flags": [
+    {
+      "fault": "healthy",
+      "level": 0,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": -100,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": -50,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": -25,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": -10,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": 10,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": 25,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": 50,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fi",
+      "level": 100,
+      "inverse_soc_outside_samples": 3324
+    },
+    {
+      "fault": "fisc",
+      "level": 10,
+      "inverse_soc_outside_samples": 0
+    },
+    {
+      "fault": "fisc",
+      "level": 30,
+      "inverse_soc_outside_samples": 896
+    },
+    {
+      "fault": "fisc",
+      "level": 100,
+      "inverse_soc_outside_samples": 3297
+    },
+    {
+      "fault": "fisc",
+      "level": 300,
+      "inverse_soc_outside_samples": 3316
+    },
+    {
+      "fault": "fisc",
+      "level": 1000,
+      "inverse_soc_outside_samples": 3322
+    }
+  ]
+}

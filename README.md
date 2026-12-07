@@ -1,5 +1,12 @@
 # BMS 电流偏置与内短路故障可隔离性研究
 
+**老师审阅请先看：[修订实验审阅入口](REVIEW_FOR_SUPERVISOR.md)**。其中区分主窗口结论、可选补充及数据限制。
+
+
+当前主实验为 **MSO1 温度残差窗口检验**，修复后全量结果位于 `results/window_diagnosis/full_repair_20261207/`，报告见 `FULL_REVIEW.md`；原 `main/` 保留。保留老师最新反馈对应的 600/1800/3600 秒窗口、Cycle3 有色协方差、健康窗口环境界与阈值标定，以及试验前静置环境温度设置。当前结果仍有标定和覆盖缺口，不能视为全部验收通过。
+
+项目导航见 [START_HERE.md](START_HERE.md)，实验入口见 [experiments/README.md](experiments/README.md)，证据和图表见 [results/README.md](results/README.md)。代码职责整理保留，历史快照仅用于追溯，不限制继续修改。
+
 本项目使用单体锂离子电池的电压、电流和温度数据，研究电流传感器偏置与内短路的检测及区分。模型由二阶 RC 等效电路和集中参数热模型组成。
 
 **第二周已按反馈通过验收。第三周已基于冻结模型计算故障灵敏度和定量可区分度，并生成论文图 3、图 4 初版。** 主结果采用25°C和10°C，0°C保留作补充。
@@ -216,4 +223,10 @@ MSO1通过电压、电量和极化动态约束电芯电流，再检查热平衡�
 
 ## 10. 下一阶段
 
-第四周将实现诊断器，在无故障工况上校准阈值，并用故障注入检验第三周给出的预测边界。
+修订后的残差诊断器在独立健康工况上标定阈值，并用故障注入检验第三周给出的预测边界。
+
+## 修订后的主实验与论文结果
+
+已在原方案上完成全量窗口注入、配对审计、正确率曲线、图1/5/6和健康背景差异分析。当前参考结果位于 `results/window_diagnosis/full_repair_20261207/`，结论与限制见该目录 `FULL_REVIEW.md`，运行记录见 `run_receipt.json`。复现命令见 `START_HERE.md`。原 `main/` 与小批结果保留，历史freeze文件不限制后续修改。
+
+图2保留在 `results/week1/structural/`，图3/4保留在 `results/week3/quantitative/`。第3周原预测与当前MSO1匹配预测分别保留，不能混用统计判据。窗口全量主实验之后，已另外补跑真正MSO2敏感性和MSO1温度CUSUM，见 `results/window_diagnosis/supplement_mso2_online_20261207/SUPPLEMENT_REVIEW.md`。MSO2的部分反推SOC越域，未并入主隔离器；在线检测没有验证报警触发的端到端隔离链。

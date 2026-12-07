@@ -1,6 +1,9 @@
-"""Causal open-loop residuals and a two-sided voltage CUSUM."""
+"""Electrothermal diagnostic residuals and fault scores."""
 import numpy as np
+from scipy.linalg import solve_triangular
 from scipy.signal import lfilter
+
+from src.distinguishability import profile
 
 from src.model import simulate
 
@@ -42,7 +45,7 @@ def voltage_driven_temperature(time, voltage, ambient, p, ocv, initial):
 
 def residuals(time, current, voltage, temperature, ambient, parameters, ocv, initial,
               *, direct=None):
-    """Return voltage, MSO 1 and MSO 2-inspired temperature residuals."""
+    """Return voltage, MSO 1 and MSO 5 temperature residuals."""
     if direct is None:
         direct = simulate(time, current, ambient, parameters, ocv, soc0=initial[0],
                           polarization0=initial[1:3], temperature0=initial[3])
@@ -68,3 +71,45 @@ def alarms(score, threshold):
 
 def trailing_mean(values, samples):
     return lfilter(np.ones(samples) / samples, [1.], values)
+
+
+def whiten_thermal_window(time, voltage, residual, parameters, stride, factor):
+    """Whiten MSO1 and the linear thermal responses to ambient and g * V²."""
+    conductance = parameters['hA_W_K']
+    tau = parameters['Cth_J_K'] / conductance
+    decay = np.exp(-np.diff(time) / tau)
+    chamber = -np.expm1(-(time - time[0]) / tau)
+    short = np.zeros(len(time))
+    for k, weight in enumerate(decay):
+        short[k + 1] = weight * short[k] + (1 - weight) * voltage[k]**2 / conductance
+    columns = np.column_stack((residual, chamber, short))
+    return solve_triangular(factor, columns[stride::stride], lower=True).T
+
+
+def thermal_window_glr(target, ambient, short, ambient_limit):
+    """Bounded ambient-only H0 versus bounded ambient plus nonnegative ISC H1."""
+    null, _, offset0 = profile(target, np.zeros_like(short), ambient, ambient_limit)
+    alt, leak, offset1 = profile(target, short, ambient, ambient_limit, rival_nonnegative=True)
+    return max(0., 2 * (null - alt)), offset0, offset1, leak
+
+
+def thermal_glr_projections(projections, gram, ambient_limit):
+    """Same bounded GLR using only y'a and y's; accepts batches of samples.
+
+    This is also the sufficient two-dimensional statistic for Gaussian null
+    calibration. The full colored covariance is applied before these projections.
+    """
+    values = np.asarray(projections)
+    pa, ps = values[..., 0], values[..., 1]
+    aa, cross, ss = gram[0, 0], gram[0, 1], gram[1, 1]
+    a0 = np.clip(pa / aa, -ambient_limit, ambient_limit)
+    explained0 = 2 * a0 * pa - a0 * a0 * aa
+    perpendicular = max(aa - cross * cross / ss, 0.)
+    a1 = np.clip((pa - cross * ps / ss) / perpendicular,
+                 -ambient_limit, ambient_limit) if perpendicular > 0 else np.zeros_like(pa)
+    g = (ps - cross * a1) / ss
+    a1 = np.where(g < 0, a0, a1)
+    g = np.maximum(g, 0.)
+    explained1 = (2 * a1 * pa + 2 * g * ps - a1 * a1 * aa
+                  - 2 * a1 * g * cross - g * g * ss)
+    return np.maximum(explained1 - explained0, 0.)
