@@ -1,0 +1,13 @@
+temperature_c,cycle,onset_s,window_s,supported,calibrated,continuous_remaining_s
+25,UDDS,16884.0,600,True,True,3692.0
+25,UDDS,16884.0,1800,True,True,3692.0
+25,UDDS,16884.0,3600,True,False,3692.0
+10,UDDS,16266.0,600,True,True,5109.0
+10,UDDS,16266.0,1800,True,True,5109.0
+10,UDDS,16266.0,3600,True,False,5109.0
+0,UDDS,3134.0,600,True,True,3723.0
+0,UDDS,3134.0,1800,True,True,3723.0
+0,UDDS,3134.0,3600,True,False,3723.0
+10,Trise_pause,25539.0,600,True,True,6401.0
+10,Trise_pause,25539.0,1800,True,True,6401.0
+10,Trise_pause,25539.0,3600,True,False,6401.0

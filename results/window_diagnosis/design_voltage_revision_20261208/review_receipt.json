@@ -1,0 +1,16 @@
+{
+  "hashes_unchanged": {
+    "settings.json": true,
+    "window_manifest.csv": true,
+    "scores.csv": true,
+    "calibration_summary.csv": true,
+    "experiments/run_design_voltage_revision.py": true,
+    "src/design_baseline.py": true,
+    "src/distinguishability.py": true,
+    "src/model.py": true
+  },
+  "engineering_inversion_checked_rows": 896,
+  "calibration_q99_readback": true,
+  "independent_constrained_voltage_fits": 21,
+  "max_score_error": 9.094947017729282e-13
+}

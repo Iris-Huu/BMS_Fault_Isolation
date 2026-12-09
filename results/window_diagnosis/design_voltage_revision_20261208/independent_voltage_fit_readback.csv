@@ -1,0 +1,22 @@
+source,window_s,onset_s,fault,level,saved_score,independent_lsq_score,absolute_error
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-20-17_01.43 25degC_US06_Pan18650PF.mat,1800,6.0,healthy,0,3.418963440236647,3.418963440236647,0.0
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-20-17_01.43 25degC_US06_Pan18650PF.mat,1800,6.0,fisc,100,33.26869289743552,33.26869289743552,0.0
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-20-17_01.43 25degC_US06_Pan18650PF.mat,1800,6.0,fi,-50,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat,3600,8348.0,healthy,0,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat,3600,8348.0,fisc,100,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat,3600,8348.0,fi,-50,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_US06_Pan18650PF.mat,600,1146.0,healthy,0,37.79940621391297,37.79940621391285,1.1368683772161603e-13
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_US06_Pan18650PF.mat,600,1146.0,fisc,100,57.75021025275633,57.75021025275622,1.1368683772161603e-13
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_US06_Pan18650PF.mat,600,1146.0,fi,-50,36.274696030279436,36.27469603027955,1.1368683772161603e-13
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat,3600,15255.0,healthy,0,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat,3600,15255.0,fisc,100,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat,3600,15255.0,fi,-50,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_04.58 0degC_US06_Pan18650PF.mat,600,1.0,healthy,0,278.5428530490549,278.5428530490549,0.0
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_04.58 0degC_US06_Pan18650PF.mat,600,1.0,fisc,100,334.30014641316615,334.30014641316524,9.094947017729282e-13
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_04.58 0degC_US06_Pan18650PF.mat,600,1.0,fi,-50,293.60215325910104,293.60215325910104,0.0
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat,3600,3049.0,healthy,0,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat,3600,3049.0,fisc,100,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat,3600,3049.0,fi,-50,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat,3600,24090.0,healthy,0,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat,3600,24090.0,fisc,100,0.0,0.0,0.0
+data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat,3600,24090.0,fi,-50,0.0,0.0,0.0

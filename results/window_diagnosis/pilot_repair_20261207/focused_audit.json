@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "score_rows": 1540,
+  "healthy_pairs": 140,
+  "same_evaluation_onsets_as_original": true,
+  "all_faults_share_controls": true,
+  "biases_equal_healthy_mso1": true,
+  "calibrated_decisions_match_scores": true,
+  "full_resistance_grid_run": false,
+  "online_run": false
+}

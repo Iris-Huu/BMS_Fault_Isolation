@@ -1,0 +1,13 @@
+{
+  "r1_inputs_unchanged": {
+    "settings.json": true,
+    "window_manifest.csv": true,
+    "scores.csv": true,
+    "calibration_summary.csv": true
+  },
+  "exact_window_and_amplitude_join": true,
+  "matched_benign_rows": 6912,
+  "voltage_physical_windows": 128,
+  "prior_design_windows": 128,
+  "uncalibrated_rows": 54
+}

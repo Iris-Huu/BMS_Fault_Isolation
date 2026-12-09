@@ -1,0 +1,67 @@
+{
+  "version": "2026-12-07-mso1-full-1",
+  "commands": [
+    "python -B experiments/run_main_window_diagnosis.py --output results/window_diagnosis/full_repair_20261207",
+    "python -B experiments/summarize_window_diagnosis.py --output results/window_diagnosis/full_repair_20261207",
+    "python -B tools/close_window_experiments.py --output results/window_diagnosis/full_repair_20261207"
+  ],
+  "all_exit_codes": 0,
+  "unit_checks_passed": 9,
+  "week3_analytic_check_passed": true,
+  "closing_audit": {
+    "passed": true,
+    "reviewed_subset_rows_matched": 1540,
+    "representative_counterfactuals": 60,
+    "representative_scores_reproduce_full_run": true,
+    "thresholds_changed_during_analysis": false,
+    "counterfactuals_are_offline_only": true,
+    "online_rerun": false
+  },
+  "previous_numerical_and_plot_files_unchanged": 297,
+  "navigation_docs_changed": [
+    "results/README.md"
+  ],
+  "source_sha256": {
+    "experiments/run_main_window_diagnosis.py": "81d2c76e227432d1bdfd004dc05918b5d48b48986252281cc85ee56f09f6c9a6",
+    "experiments/summarize_window_diagnosis.py": "60d3b683cf017832a3bb79f5d837e05f953dc1e3c1d2c351a304358c526e3921",
+    "src/diagnoser.py": "45cf0b46bab924458ea77569e2dbcc6393a448f6ed4665be524a54b36d29aee5",
+    "src/window_diagnosis.py": "e2f72a3b28d6fc40310e0b60f37ed7b34e7fad2ea182d66ed16c1f43b9bcda65",
+    "src/model.py": "8bd23e13e5e6b4f1d0fe0d56225c9947fce8784dab8cf27b7af7697e38a5cf44",
+    "src/distinguishability.py": "8141cdd43aaf41444f0016893396b7372451f0cab79d7129d0a9dffaecfbdd83",
+    "src/experiment_data.py": "f01f1b87f9ea7a1818302ad610d9c60b92c178a661addc2665a32b5d6e9c9007",
+    "src/protocol.py": "d5f2731911911a8c142982427484595e3709b15856218ce4cffe77fc9e636795",
+    "src/evaluation.py": "10260ef0023ac0015bb01362bfb29aa8a6dbdd87580e9aad7bcc49f5baa25252",
+    "tools/close_window_experiments.py": "4e2ca8562fcaff9f3d1d659a16ef0a642f221ce7417fc264e64c2c347f9d07f1"
+  },
+  "result_sha256": {
+    "figure1_model_and_faults.png": "1ac10b45ff6dbf10c3aebd4a6c65cf7e49214389c9ea3b5089b0606181c14695",
+    "window_overlap.csv": "9c71729f8ad1f955b14d12d2260e022e9cb522293b4c206eccd5872efb8c05aa",
+    "figure1_model_and_faults.pdf": "bbb62cd6b23b90c3b51e014e99ee7d3bdc8ab775d1ec91fc588949d13520229c",
+    "summary.log": "143cc079531165aa316be99692b31fea6257390381452ef80afa472bc6e5b620",
+    "coverage.csv": "d383e9bac2180d25bdc0478c040a1ef29fb91d74ddd2de0d65cbe1ea706ca05e",
+    "isolation_performance.csv": "baadbead1758bf0794d4d29f1f5b85110c3c034aec65de59d2fa6f1112760188",
+    "confusion_counts.csv": "91adaef5f56e1a87aad817a459d00afe968f285c1e90304bdb16c151f2d6a121",
+    "closing.log": "caf8615da311fd2ddcaffc84fc173ac3958791547392d48c2020680fa358beb6",
+    "closing_audit.json": "995e2b4c48758d1b042fe5bf2adf140e80cd8aea611c43fedd37a6166cece540",
+    "settings.json": "6c5d980ddf5fbf72a6f6fffc73b8ed4c8b27368364cf39aae4d05a763109740f",
+    "run.log": "c87bf165b1659e855f91181ac4ef7cce031998622f2c850ca84403b3ed77b31b",
+    "predictions.csv": "b8a2c450eaa1e2ed1ef6844f4bf9808a70c892967b0b2d5bc2dd9c1d2e8302c4",
+    "healthy_false_isc.csv": "cf3b789f9a50d21f05dac35363a0e0482ce7aa68766741fa00a568df8f98def8",
+    "figure5_residuals.pdf": "a42c450990f77c259c470913763292295cecb5923671edd3c25b70a19bde57bc",
+    "figure5_trace.csv": "f9b07388e7b07c9e92b48e6df29bfe0332ec23b96488b0de23de829e59810ec9",
+    "figure6_prediction_vs_injection.png": "d18380633432be3f52a66c1b6250d9508e01df2f66edb2cff108e458872a3efc",
+    "figure5_residuals.png": "7b1200448ab4bcfae71c9241bc82252cc33c42b2a6ed1b3c0104cf1f303d80dd",
+    "figure6_prediction_vs_injection.pdf": "a8bcd5db99d4f40a1a08310c8a8f8598986e8471606ea5cb20fca818e9d209c5",
+    "isolation_vs_window.png": "a17f7521f6770a1a3a3e5045f12ea2e2117211b7829245faaaf64942a191c195",
+    "isolation_vs_window.pdf": "9a3ef819bb41e960f26f702592382114703328a7a3d296819611d1554cc2fd99",
+    "scores.csv": "6649920c3ebb1e9e011d62aec7c219656000929d82249f4d769a58d61bdb727f",
+    "representative_gap_audit.csv": "cfab5ea4f1f53ec744f8ab934c14e7b4bfa39ec523521d89c08ecef85276c199",
+    "isolation_vs_resistance.png": "d68fa8b8f8f54d5d87b952322d2ec066e92a29ccad7dff6be87b367659b85136",
+    "calibration_windows.csv": "2171ff16c9f0972e4b05bfca7aceb02d400c557110bdfb53f765ad8704802c4e",
+    "isolation_vs_resistance.pdf": "b4e6c514cc0a6ba433f16c9ecb44ceddc632260fca946e56f7036f5d5a07813b",
+    "FULL_REVIEW.md": "f192efb32dceb8f74ba3b1fb85e22bff7da931d15268dae72ae1d908ecd8798c",
+    "boundary_comparison_all_criteria.csv": "62fb37960a51603acea6b51926f4a9c3896c10cc2d3dd99456bc9183041b6966",
+    "predicted_observed_boundary.csv": "b5af1ea276b1d8b13789cc0607ea68b9b5a7ecead8ed98a1d165d4943b1c33e6",
+    "healthy_background_summary.csv": "3b94392f736cd8bc1a25ed1425163e9d73de3860350974911bd03e3dcac8058f"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "warmup_s": 60,
+  "maximum_preroll_s": 300,
+  "gate": "new threshold crossing after onset",
+  "calibration_rule": "one past the largest healthy Cycle 4 score per temperature and method",
+  "trace_definition": "thermal_cusum uses the sign-symmetric MSO1 temperature residual; detection only",
+  "exposure": "one held-out healthy stream per recorded part, score resets at gaps",
+  "records": [
+    {
+      "temperature_c": 0,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_22.03 0degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "56f0ee7bd700df37cb272e8bafbb8618add3a324ad351199d59f596ea5c2be49",
+      "exposure_hours": 2.0583333333333336,
+      "calibration_alarms": 0,
+      "fits": {
+        "thermal_cusum": [
+          0.11980200607686553,
+          0.15526111397836934
+        ],
+        "raw_voltage": [
+          3.534185227237235,
+          0.24130512063672968
+        ],
+        "voltage_soc_ekf": [
+          -0.0030619165123939585,
+          0.01154123863778738
+        ],
+        "voltage_only": [
+          -0.01154730129420245,
+          0.011786794473682529
+        ]
+      },
+      "thresholds": {
+        "thermal_cusum": 1718.1108358386111,
+        "raw_voltage": 4.307590878847597,
+        "voltage_soc_ekf": 447.13658488298194,
+        "voltage_only": 993.932260956946
+      },
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/04-05-17_22.50 10degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "79a6fd2ab41341003f8c4a6451258bab7d29430fabb1b71a01298fd88edfb799",
+      "exposure_hours": 2.6691666666666665,
+      "calibration_alarms": 0,
+      "fits": {
+        "thermal_cusum": [
+          0.05465244921215451,
+          0.156839530974047
+        ],
+        "raw_voltage": [
+          3.6642367351712615,
+          0.2811895156846558
+        ],
+        "voltage_soc_ekf": [
+          0.0006740337377419969,
+          0.005536584178385385
+        ],
+        "voltage_only": [
+          0.0023248974018552637,
+          0.011981705701347744
+        ]
+      },
+      "thresholds": {
+        "thermal_cusum": 1254.4269177824847,
+        "raw_voltage": 4.108250242027815,
+        "voltage_soc_ekf": 794.5259012389632,
+        "voltage_only": 2381.884718808289
+      },
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-19-17_14.31 25degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "5623114bb567a4afd9ffc5167a8d3961682d5d332030d070e735659c18082895",
+      "exposure_hours": 3.242777777777778,
+      "calibration_alarms": 0,
+      "fits": {
+        "thermal_cusum": [
+          -0.25171826956369614,
+          0.18865714700002292
+        ],
+        "raw_voltage": [
+          3.651074062306454,
+          0.35141857289492795
+        ],
+        "voltage_soc_ekf": [
+          -0.0001346135985753616,
+          0.0059207268798831016
+        ],
+        "voltage_only": [
+          -0.0038970431834803865,
+          0.011770168126812232
+        ]
+      },
+      "thresholds": {
+        "thermal_cusum": 4806.241674762852,
+        "raw_voltage": 3.1325841597421116,
+        "voltage_soc_ekf": 15028.784564500205,
+        "voltage_only": 9119.934736399588
+      },
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-19-17_13.32 3406_Pause4.mat",
+      "constant_ambient_c": 25.61949,
+      "frozen_offset_c": 0.0
+    }
+  ]
+}

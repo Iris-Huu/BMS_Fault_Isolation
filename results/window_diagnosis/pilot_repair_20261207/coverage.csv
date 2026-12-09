@@ -1,0 +1,8 @@
+temperature_c,cycle,window_s,eligible_onsets,enrolled,calibrated,bound_c,threshold,bound_source
+25,UDDS,3600,513,20,False,0.5885229933066335,,1800s_bound_for_exploration
+25,UDDS,1800,7449,20,True,0.5885229933066335,0.18767992510032627,Cycle_1_2_and_Cycle_4
+10,UDDS,3600,4067,20,True,0.20947157019603363,4.017895700812687,Cycle_2_and_LA92
+10,UDDS,1800,9253,20,True,0.25174434985604194,0.36265291766898144,Cycle_1_2_and_Cycle_4
+0,UDDS,3600,512,20,False,0.17146345785762973,,1800s_bound_for_exploration
+0,UDDS,1800,3253,20,True,0.17146345785762973,2.919124454352243,Cycle_1_2_and_Cycle_4
+10,Trise_pause,3600,8399,20,True,0.5442914600777636,5.703637818961674,reserved_Trise_blocks_1_3_dense_healthy_and_fitted_null

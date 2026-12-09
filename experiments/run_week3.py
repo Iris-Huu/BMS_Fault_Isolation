@@ -1,6 +1,5 @@
 """Reproduce the Week 3 quantitative analysis and draft paper figures."""
 import argparse
-from functools import lru_cache
 import json
 from pathlib import Path
 import sys
@@ -10,9 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from scipy.linalg import cholesky
 from scipy.optimize import brentq, minimize_scalar
-from scipy.stats import norm
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -22,24 +19,10 @@ from src.io import load_panasonic_data
 from src.model import simulate
 from src.preparation import file_digest
 
-DURATIONS = (10, 30, 60, 300, 600, 1800, 3600)
-STATES = ['soc', 'v1_v', 'v2_v', 'temperature_c']
-INPUTS = ['time_s', 'current_discharge_positive_a', 'ambient_input_c']
-COVARIANCES = ['cycle3_colored', 'total_white', 'sensor_white']
-AMBIENT = .35
-ALPHA = 1 / 3600
-POWER = .90
-THRESHOLD = (norm.isf(ALPHA) + norm.ppf(POWER)) ** 2 / 2
-
-
-def read_records(path):
-    return json.loads(path.read_text(encoding='utf-8'))
-
-
-def rest_segments(t, current):
-    rest = np.abs(current) <= .05
-    splits = np.r_[0, np.flatnonzero((rest[:-1] != rest[1:]) | (np.diff(t) > 2.)) + 1, len(t)]
-    return [(a, b) for a, b in zip(splits[:-1], splits[1:]) if rest[a] and b - a > 1]
+from src.protocol import (DURATIONS, STATES, INPUTS, COVARIANCES, AMBIENT,
+                          ALPHA, POWER, THRESHOLD)
+from src.experiment_data import (read_records, rest_segments, standardize,
+                                 noise_factor, datasets)
 
 
 def select_windows(t, segments, reference_soc, soc_grid, duration, limit):
@@ -141,65 +124,6 @@ def nonlinear_check(t, i, amb, p, ocv, initial, target, sig, nominal, base):
                     row['linear_D_' + '+'.join(name)] = profile(linear_w, a, c, 2 * AMBIENT)[0]
             rows.append(row)
     return rows
-
-
-@lru_cache(maxsize=16)
-def noise_factor(temperature, duration, stride, covariance, channels):
-    folder = ROOT / f'results/week3/preparation/noise/{temperature}C'
-    if covariance == 'cycle3_colored':
-        with np.load(folder / 'cycle3_colored_autocovariance.npz') as source:
-            matrix = colored_covariance(source['gamma'], duration // stride, stride, [0, 1])
-        if channels == (0,):
-            matrix = matrix[::2, ::2]
-    else:
-        filename = ('sensor_surrogate_covariance.csv' if covariance == 'sensor_white'
-                    else 'sensor_and_model_covariance.csv')
-        raw = pd.read_csv(folder / filename, index_col=0).to_numpy()
-        matrix = raw[np.ix_(np.array(channels) + 1, np.array(channels) + 1)]
-    return cholesky(matrix, lower=True, check_finite=True)
-
-
-def datasets():
-    prep = ROOT / 'results/week3/preparation'
-    segments = pd.read_csv(prep / 'operating_segments.csv')
-    for record in read_records(prep / 'input_interface.json'):
-        cycle = record['cycle']
-        if cycle not in ['HPPC', 'US06', 'UDDS']:
-            continue
-        desired = 'zero_terminal_current' if cycle == 'HPPC' else 'driving'
-        picked = segments[(segments.temperature_c == record['temperature_c']) &
-                          (segments.cycle == cycle) & (segments.kind == desired)]
-        path = ROOT / record['input_file']
-        if not path.is_file() or file_digest(path) != record['input_sha256']:
-            # Raw data can regenerate portable input when Windows-generated CSV hashes differ.
-            raw = ROOT / record['source']
-            if file_digest(raw) != record['source_sha256']:
-                raise ValueError(f'Raw source hash mismatch: {raw}')
-            frame = load_panasonic_data(raw, ambient_setpoint_c=record['temperature_c'])
-            frame = standardize(frame)
-            if len(frame) != record['samples']:
-                raise ValueError(f'Prepared row indices no longer match {raw}')
-            starts = frame.time_s.to_numpy()[picked.start_row]
-            ends = frame.time_s.to_numpy()[picked.stop_row_exclusive - 1]
-            if not (np.allclose(starts, picked.start_s, atol=1e-5, rtol=0)
-                    and np.allclose(ends, picked.end_s, atol=1e-5, rtol=0)):
-                raise ValueError(f'Prepared segment times no longer match {raw}')
-        else:
-            frame = pd.read_csv(path)
-        yield record, frame, list(zip(picked.start_row, picked.stop_row_exclusive))
-    path = next((ROOT / 'data/raw/Panasonic_18650PF/10degC Trise with pause').glob('*.mat'))
-    frame = standardize(load_panasonic_data(path))
-    record = dict(temperature_c=10, cycle='Trise_pause', ambient_source='measured',
-                  source=path.relative_to(ROOT).as_posix(), source_sha256=file_digest(path),
-                  model_parameters='results/week3/preparation/model_v1/10C.json')
-    t, current, _ = frame[INPUTS].to_numpy().T
-    yield record, frame, [(a, b) for a, b in rest_segments(t, current) if t[b-1]-t[a] >= 600]
-
-
-def standardize(frame):
-    return frame.rename(columns={'Time': 'time_s', 'Current_discharge_positive': INPUTS[1],
-                                'Chamber_Temp_degC': INPUTS[2],
-                                'Battery_Temp_degC': 'measured_temperature_c'})
 
 
 def run(output, limit):

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "mso2_rows": 4284,
+  "all_mso2_rows_match_main": true,
+  "analytic_signed_bias_response_verified": true,
+  "mso2_inversion_outside_rows": 555,
+  "mso2_supported_pair_rows": 3626,
+  "mso2_domain_validity_all_passed": false,
+  "online_valid_rows": 6240,
+  "matched_health_exposure_across_methods": true,
+  "false_alarm_rates_recomputed": true,
+  "delays_and_pairing_verified": true,
+  "observed_thermal_rates_below_one_per_hour": true,
+  "no_mso2_classifier_claim": true,
+  "primary_window_decisions_unchanged": true
+}

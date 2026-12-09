@@ -1,0 +1,32 @@
+{
+  "source_hashes_unchanged": {
+    "experiments/run_required_revision.py": true,
+    "src/revision_validation.py": true,
+    "src/model.py": true,
+    "src/diagnoser.py": true,
+    "src/window_diagnosis.py": true,
+    "src/experiment_data.py": true,
+    "model_0": true,
+    "model_10": true,
+    "model_25": true,
+    "covariance_0": true,
+    "covariance_10": true,
+    "covariance_25": true,
+    "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_22.03 0degC_Cycle_4_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_10.36 0degC_LA92_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/10degC/Drive Cycles/04-05-17_22.50 10degC_Cycle_4_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_LA92_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-19-17_14.31 25degC_Cycle_4_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_09.38 25degC_LA92_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-20-17_01.43 25degC_US06_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_US06_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_04.58 0degC_US06_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat": true,
+    "data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat": true
+  },
+  "uniform_threshold_readback_passed": true,
+  "raw_temperature_stress_readbacks": 32,
+  "max_score_absolute_error": 3.410605131648481e-13
+}

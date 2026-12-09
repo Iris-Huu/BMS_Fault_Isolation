@@ -1,0 +1,3 @@
+# Keep experimental manifests, archived code and results byte-for-byte.
+# In particular, do not convert the preserved CRLF checkpoint files at checkout.
+* -text

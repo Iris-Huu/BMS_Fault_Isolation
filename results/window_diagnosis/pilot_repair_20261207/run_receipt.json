@@ -1,0 +1,37 @@
+{
+  "version": "2026-12-07-mso1-focused-1",
+  "command": "python -B experiments/run_main_window_diagnosis.py --pilot --output results/window_diagnosis/pilot_repair_20261207",
+  "exit_code": 0,
+  "unit_checks_passed": 9,
+  "audit": {
+    "passed": true,
+    "score_rows": 1540,
+    "healthy_pairs": 140,
+    "same_evaluation_onsets_as_original": true,
+    "all_faults_share_controls": true,
+    "biases_equal_healthy_mso1": true,
+    "calibrated_decisions_match_scores": true,
+    "full_resistance_grid_run": false,
+    "online_run": false
+  },
+  "old_results_unchanged": 286,
+  "source_sha256": {
+    "src/diagnoser.py": "45cf0b46bab924458ea77569e2dbcc6393a448f6ed4665be524a54b36d29aee5",
+    "src/window_diagnosis.py": "e2f72a3b28d6fc40310e0b60f37ed7b34e7fad2ea182d66ed16c1f43b9bcda65",
+    "experiments/run_main_window_diagnosis.py": "81d2c76e227432d1bdfd004dc05918b5d48b48986252281cc85ee56f09f6c9a6",
+    "tools/review_window_pilot.py": "7313cf05f660b1016028afc044a8c9b5eb15f37b9354b4704ff871912025333b"
+  },
+  "result_sha256": {
+    "coverage.csv": "24b4de1005f29b2a325b0fa11fcbf71dcee28e4697f83da4a8a60ea84d1afb24",
+    "focused_performance.csv": "211c03d64d6e63b7cac657ecb2a8c3ff4527a987dc9904ea4750c524dd742e80",
+    "settings.json": "75fc688f03e83cd088d26a274a7a8cf3d4ab23bb5979f1895d109eb665800b5c",
+    "run.log": "839a03b17e49beb519c1f725fed47cddc69d44635895c8770ac165560edf19bd",
+    "focused_prediction_vs_observed.pdf": "56517c61b69264749c5edcd11c56a04f4173b609623e8b780246d1346fa19ffb",
+    "predictions.csv": "bab72a4d443562be65f6f4ebd79f7241be7cdaed5fde76d8ba66f5a70ce79bf9",
+    "focused_prediction_vs_observed.png": "483096701642255a352df627e28a42716e385889933e95d60e5e0da2f1335f6c",
+    "FOCUSED_REVIEW.md": "487d569856cd938efe47d023615d1c506f521c4a4d5cf63b9a907440d42cba35",
+    "scores.csv": "1a9e97ca04dc3c1a0ae929df07d499ea293b77bbbcef3c49e00d72dc14b52789",
+    "calibration_windows.csv": "2171ff16c9f0972e4b05bfca7aceb02d400c557110bdfb53f765ad8704802c4e",
+    "focused_audit.json": "da842a14d4d686af2312425ebcf3c1a0313c7558f2c22fea6eedae4b1c872ff1"
+  }
+}

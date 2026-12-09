@@ -1,0 +1,10 @@
+{
+  "script_sha256": "0b2df850ab41960c7f98ecf45e66102e28b101ae5fcd218c7916b0998472c0f6",
+  "input_sha256": {
+    "results/window_diagnosis/design_voltage_revision_20261208/baseline_comparison.csv": "7039435b316773be7ecf7fc252248deaff58e5739d030917de585216f95510c5",
+    "results/window_diagnosis/required_revision_20261208/prediction_confusion.csv": "2587dd50ea1d3a8ad70f0cfd1ce37975f14c97b545dbc11b9443b296c3ad2bff",
+    "results/window_diagnosis/design_voltage_revision_20261208/prior_boundary_windows.csv": "f71475de85196e2c61151da82e373b512746c8b0a68f17a6a11c6e4411b8966b",
+    "results/window_diagnosis/design_voltage_revision_20261208/engineering_precision_summary.csv": "a6b3f3d0c4368201b35ca0ba1e4a7ab299b7d2fe39f7bf780e4890e17f01898f"
+  },
+  "description": "Review figures only; no new trials, calibration or outcome selection."
+}

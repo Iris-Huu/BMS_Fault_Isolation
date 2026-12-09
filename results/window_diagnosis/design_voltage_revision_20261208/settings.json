@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-12-08T19:45:27.203266+00:00",
+  "seed": 20261209,
+  "completed": true,
+  "input_directory": "results/window_diagnosis/required_revision_20261208",
+  "input_sha256": {
+    "settings.json": "dc544385c99f645dfdd483b94364ae14a4b02f0546bfaf4ededfc44c5d5a3259",
+    "window_manifest.csv": "6cac481c9aee576d41a87014312fed13e308d526fbbf9b1de64cf905c932216a",
+    "scores.csv": "e42a0a75a06141f92e10b969b5514a81ed21d5c40b58a7660ff871be0467da49",
+    "calibration_summary.csv": "6feaccd63630e5b2909f39fda0b3d7d26edced4385e76a6cb2bece997d04a535"
+  },
+  "prior_alpha": 0.0002777777777777778,
+  "prior_power": 0.9,
+  "nominal_kl_threshold": 11.205304637001007,
+  "r3_delta": "(Phi^-1(1-alpha)+Phi^-1(power))*sigma_T/sqrt(neff); sigma from Cycle3 lag zero, neff from frozen preparation table; no injection outcomes or tuned GLR c",
+  "r3_environment": "report worst two-hypothesis bound 2*Delta and centered background separately; Delta includes environment errors and systematic model offsets, not sensor spec alone",
+  "r4": "positive 2log LR of separate H_i: free signed current offset+bounded ambient versus H_isc: nonnegative conductance+bounded ambient; not a generic anomaly detector",
+  "r4_bias": "inject b/1000 into measured current, leave measured voltage/temperature unchanged; reconstruct nominal and local templates around this observed current, no true label given to GLR",
+  "r4_calibration": "exact R1 healthy window manifest, same healthy empirical/Gaussian q99 maximum rule, independently calibrated voltage thresholds; fitted H_i Gaussian null, 8192 draws/window",
+  "r4_stress": "R1 pressure changes only temperature observations; voltage GLR inputs and scores identical, retained in comparison as such",
+  "limitations": "conditional on reference initial states (including initial temperature), ambient inputs and frozen model; same cell, semi-synthetic injections; local Gaussian templates",
+  "code_sha256": {
+    "experiments/run_design_voltage_revision.py": "aaef8e38b23f9573e98d0c6c7a97c4f195f2ec2b5c1b014f221afd480bd6551e",
+    "src/design_baseline.py": "dc567b825d493e853c751e73b416d6594a79b1ea0420c84818188feb487bff3b",
+    "src/distinguishability.py": "8141cdd43aaf41444f0016893396b7372451f0cab79d7129d0a9dffaecfbdd83",
+    "src/model.py": "2a13df8daae851463ca40f836a001c33a96df83ee944c289a8bdf76a945cc9d8"
+  },
+  "effective_samples_sha256": "8d6889cf9239fd03c60ccdd84e04ef570a932c866c9cd5bee8bfa6b104a62207",
+  "completed_utc": "2026-12-08T19:48:02.401380+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "overlap_violations": [],
+  "overlap_check_passed": true,
+  "bias_mso1_score_difference_max": 0.0,
+  "scored_rows": 13824,
+  "physical_evaluation_windows": 128,
+  "note": "Nonoverlap is within source and duration, including calibration/evaluation. Durations, fault amplitudes, bounds and stress scenarios reuse data; one cell, not independent-cell replications."
+}

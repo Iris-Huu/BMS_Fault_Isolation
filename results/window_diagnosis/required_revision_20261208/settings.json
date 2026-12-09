@@ -1,0 +1,229 @@
+{
+  "started_utc": "2026-12-08T19:24:39.044176+00:00",
+  "seed": 20261208,
+  "windows_s": [
+    600,
+    1800,
+    3600
+  ],
+  "resistances_ohm": [
+    10,
+    30,
+    50,
+    70,
+    100,
+    150,
+    200,
+    300,
+    1000
+  ],
+  "biases_ma": [
+    -100,
+    -50,
+    -25,
+    -10,
+    10,
+    25,
+    50,
+    100
+  ],
+  "design_bounds_c": [
+    0.2,
+    0.35,
+    0.5
+  ],
+  "selection": "seeded random greedy packing of OCV-supported candidates; within each record and duration, closed windows do not share observations; no cap or result-dependent reseeding",
+  "calibration": "driving: healthy Cycle4 and exact-name LA92; rest: Trise long blocks 1 and 3 reserved for ALL durations; no Cycle3 or evaluation windows used for thresholds",
+  "calibration_rule": "max(nonoverlapping healthy empirical q99, maximum fitted-H0 Gaussian q99), 8192 draws per calibration window, fixed design ambient bounds",
+  "predictor": "kappa=mean(V[:-1]^2)/hA; delta=sqrt(threshold)/norm(whitened ambient response); R*=kappa/(bound-b0+delta); b0 from matched healthy background only",
+  "stress": "subtract bound*(1-exp(-t/tau)) from injected and matched healthy temperatures; canonical worst prior b0=-bound also reported separately from background-aware b0-bound prediction",
+  "evidence": "single-cell measured healthy background plus model differential injection; no end-to-end online isolation; intervals are binomial reference intervals conditional on nonindependent record backgrounds",
+  "code_sha256": {
+    "experiments/run_required_revision.py": "ced99ebda1c33ff19835761a1f621da19bc17f717476dc57af1590c9f184a79d",
+    "src/revision_validation.py": "db36e2b50df2e2c1542e7953650545b897c126d472f795c0112171a214a373ba",
+    "src/model.py": "2a13df8daae851463ca40f836a001c33a96df83ee944c289a8bdf76a945cc9d8",
+    "src/diagnoser.py": "45cf0b46bab924458ea77569e2dbcc6393a448f6ed4665be524a54b36d29aee5",
+    "src/window_diagnosis.py": "e2f72a3b28d6fc40310e0b60f37ed7b34e7fad2ea182d66ed16c1f43b9bcda65",
+    "src/experiment_data.py": "f01f1b87f9ea7a1818302ad610d9c60b92c178a661addc2665a32b5d6e9c9007"
+  },
+  "model_sha256": {
+    "0": "deb7a3b8cf488a23cfd09c4eb8b503af675bc8d21b398df413d593689dfd3f6a",
+    "10": "8fcbb0962e0227831b880c37923750c2c36c4fc71d518698f2b6567fc669cfde",
+    "25": "cf3be812130fedc011f2512f97acf8e6fb9f1cd7370ea2f4ac0cb811e2be36fe"
+  },
+  "covariance_sha256": {
+    "0": "bdb74ef38b5125342b2b25c9edc9bf103c723ae71e845faa23c5426f643890a1",
+    "10": "f30ab87a03b6a91fbe37546aaf119321ab7c44efe8df011e29a2ab32e3399e8a",
+    "25": "3c02264f6a34a1c320c4f44c47652f6a01e3fd0ad6b106f534989ae8ea4b154c"
+  },
+  "sources": [
+    {
+      "temperature_c": 0,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_22.03 0degC_Cycle_4_Pan18650PF.mat",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "model_parameters": "results/week3/preparation/model_v1/0C.json",
+      "sha256": "56f0ee7bd700df37cb272e8bafbb8618add3a324ad351199d59f596ea5c2be49",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "LA92",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_10.36 0degC_LA92_Pan18650PF.mat",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "model_parameters": "results/week3/preparation/model_v1/0C.json",
+      "sha256": "3225340cb1a3b8ef2527c703b71953ff7e47b853bf2442b9eb0185e37c5d7e4a",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/04-05-17_22.50 10degC_Cycle_4_Pan18650PF.mat",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "model_parameters": "results/week3/preparation/model_v1/10C.json",
+      "sha256": "79a6fd2ab41341003f8c4a6451258bab7d29430fabb1b71a01298fd88edfb799",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "LA92",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_LA92_Pan18650PF.mat",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "model_parameters": "results/week3/preparation/model_v1/10C.json",
+      "sha256": "fa07e78f300ec15d58e110675268c1ca9c20a606526330b3b2d0ec40b1e15c9c",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "Cycle_4",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-19-17_14.31 25degC_Cycle_4_Pan18650PF.mat",
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-19-17_13.32 3406_Pause4.mat",
+      "model_parameters": "results/week3/preparation/model_v1/25C.json",
+      "sha256": "5623114bb567a4afd9ffc5167a8d3961682d5d332030d070e735659c18082895",
+      "constant_ambient_c": 25.61949,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "LA92",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_09.38 25degC_LA92_Pan18650PF.mat",
+      "ambient_source": "recorded setpoint plus frozen model offset",
+      "model_parameters": "results/week3/preparation/model_v1/25C.json",
+      "sha256": "808e837526a8c319b9ea5c63466205de900eab6d708445318e9db0a082fe6f31",
+      "frozen_offset_c": 0.10069822027083361
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "US06",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-20-17_01.43 25degC_US06_Pan18650PF.mat",
+      "source_sha256": "c12a57f8fa2bfcb7fcd30f243781390e1567acb369da647e6bdc08885deb0ac4",
+      "input_file": "data/processed/week3_preparation/25C_us06_inputs.csv",
+      "input_sha256": "4ab9d823238389a59e447d08249955058e18b9c1cb3c530576ed108c3a0dd9b2",
+      "samples": 48060,
+      "model_parameters": "results/week3/preparation/model_v1/25C.json",
+      "noise_interface": "results/week3/preparation/noise/25C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-20-17_00.44 3415_Pause1.mat",
+      "role": "evaluation",
+      "constant_ambient_c": 25.6307,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "UDDS",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat",
+      "source_sha256": "cb9d830727474c17a8eb624bfd16bbf1f4c306c8d32f831ed58ccdb820f0376a",
+      "input_file": "data/processed/week3_preparation/25C_udds_inputs.csv",
+      "input_sha256": "d6ebc454fdc894807d8e0104c6bbb6a8df03e52275ec8d6d7b134720170230d3",
+      "samples": 224186,
+      "model_parameters": "results/week3/preparation/model_v1/25C.json",
+      "noise_interface": "results/week3/preparation/noise/25C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-20-17_23.30 3416_Pause3.mat",
+      "role": "evaluation",
+      "constant_ambient_c": 25.6307,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "US06",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_US06_Pan18650PF.mat",
+      "source_sha256": "7020ba0944112eb635430ceaddbe287576d06f55ee56840ac3c30feec65af7cd",
+      "input_file": "data/processed/week3_preparation/10C_us06_inputs.csv",
+      "input_sha256": "7174635aaf6fdfed2966d62cb2fa9662f452f5ebf8093c72eec67b271f25dfbd",
+      "samples": 42000,
+      "model_parameters": "results/week3/preparation/model_v1/10C.json",
+      "noise_interface": "results/week3/preparation/noise/10C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "setpoint_fallback",
+      "role": "evaluation",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "UDDS",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat",
+      "source_sha256": "971ac1c69feeb81e1f469b6385044660df13cc200f78d204d26ef0f70a7f35bb",
+      "input_file": "data/processed/week3_preparation/10C_udds_inputs.csv",
+      "input_sha256": "e514b68fe58aeddf31dfce24555d98a7796d296cfebf5b039ba4b6bc0d915a38",
+      "samples": 210464,
+      "model_parameters": "results/week3/preparation/model_v1/10C.json",
+      "noise_interface": "results/week3/preparation/noise/10C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "setpoint_fallback",
+      "role": "evaluation",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "US06",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_04.58 0degC_US06_Pan18650PF.mat",
+      "source_sha256": "03707d28515c2d83ebcf9f29d52246c76706384b6846fd6a1adade88b624038e",
+      "input_file": "data/processed/week3_preparation/0C_us06_inputs.csv",
+      "input_sha256": "1129d4e1a7afaab49ebbd7fb2ea4d2a88fcb693b1f43bb5c1abd70cb22df066f",
+      "samples": 36631,
+      "model_parameters": "results/week3/preparation/model_v1/0C.json",
+      "noise_interface": "results/week3/preparation/noise/0C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "setpoint_fallback",
+      "role": "evaluation",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "UDDS",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat",
+      "source_sha256": "f43128fcacbd3f2c65955e02a0431be32addd1c0c847677cbe30e9d9054c6aa5",
+      "input_file": "data/processed/week3_preparation/0C_udds_inputs.csv",
+      "input_sha256": "88d28a8e210c6b4c99009da92707974fc9d1daa40040f9b9950603d36c53b232",
+      "samples": 128521,
+      "model_parameters": "results/week3/preparation/model_v1/0C.json",
+      "noise_interface": "results/week3/preparation/noise/0C/noise_interface.json",
+      "noise_role": "Cycle3 supplies discrepancy; US06/UDDS are evaluation inputs",
+      "ambient_source": "setpoint_fallback",
+      "role": "evaluation",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Trise_pause",
+      "ambient_source": "measured",
+      "source": "data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat",
+      "source_sha256": "45333fa8cc72e5a06ee30d55cd11fe2e0b06e56d61ee2b9af64c923e5669d81f",
+      "model_parameters": "results/week3/preparation/model_v1/10C.json",
+      "role": "evaluation",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.0
+    }
+  ],
+  "completed_utc": "2026-12-08T19:25:39.973947+00:00",
+  "completed": true
+}

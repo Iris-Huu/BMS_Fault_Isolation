@@ -1,0 +1,162 @@
+{
+  "legacy_seed": 20261130,
+  "onsets": "fixed Week 4 checkpoint; no new random draw",
+  "windows_s": [
+    600,
+    1800,
+    3600
+  ],
+  "input_step_s": 1,
+  "score_steps_s": [
+    1,
+    5,
+    5
+  ],
+  "repeat_definition": "distinct onset on a recorded trajectory; one per pilot condition",
+  "calibration_quantile": 0.99,
+  "quantile_method": "higher",
+  "exploratory_long_window": "If same-length bound is unavailable, display scores with 1800 s bound and no decision",
+  "max_grid_gap_s": 2,
+  "init": "reference SOC and RC state, measured cell temperature at window onset",
+  "model_sha256": {
+    "0": "deb7a3b8cf488a23cfd09c4eb8b503af675bc8d21b398df413d593689dfd3f6a",
+    "10": "8fcbb0962e0227831b880c37923750c2c36c4fc71d518698f2b6567fc669cfde",
+    "25": "cf3be812130fedc011f2512f97acf8e6fb9f1cd7370ea2f4ac0cb811e2be36fe"
+  },
+  "calibration_roles": "Cycle 1/2 bound (25C skips Cycle 1); Cycle 4 threshold; Cycle 3 covariance",
+  "covariance_sha256": {
+    "0": "bdb74ef38b5125342b2b25c9edc9bf103c723ae71e845faa23c5426f643890a1",
+    "10": "f30ab87a03b6a91fbe37546aaf119321ab7c44efe8df011e29a2ab32e3399e8a",
+    "25": "3c02264f6a34a1c320c4f44c47652f6a01e3fd0ad6b106f534989ae8ea4b154c"
+  },
+  "sources": [
+    {
+      "temperature_c": 0,
+      "cycle": "Cycle_1",
+      "role": "ambient_bound",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/05-30-17_12.56 0degC_Cycle_1_Pan18650PF.mat",
+      "sha256": "b40c5d6cb7ee52b22e140f7b9fa22fd1ca03fe6c998edaa4ad54cad1786efaa1",
+      "pretest_flags": "stale_preceding_rest;short_rest;tail_drift",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "Cycle_2",
+      "role": "ambient_bound",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/05-30-17_20.16 0degC_Cycle_2_Pan18650PF.mat",
+      "sha256": "c3329eae2d18622cfc2a0aeb3b4c64bd6e426ad782166b4e6e452d7fd0d4c3e5",
+      "pretest_flags": "stale_preceding_rest;short_rest;tail_drift",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "Cycle_4",
+      "role": "score_threshold",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-01-17_22.03 0degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "56f0ee7bd700df37cb272e8bafbb8618add3a324ad351199d59f596ea5c2be49",
+      "pretest_flags": "tail_drift",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Cycle_1",
+      "role": "ambient_bound",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-28-17_12.51 10degC_Cycle_1_Pan18650PF.mat",
+      "sha256": "a90db19e0336657d808e8238e705030dd0b68aeaa4f3b5b523c13e95b074bc24",
+      "pretest_flags": "tail_drift",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Cycle_2",
+      "role": "ambient_bound",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-28-17_18.18 10degC_Cycle_2_Pan18650PF.mat",
+      "sha256": "0d256045162ad5be8ee23b11a331d1646bce92562e266b3270aca42397894d33",
+      "pretest_flags": null,
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Cycle_4",
+      "role": "score_threshold",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/04-05-17_22.50 10degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "79a6fd2ab41341003f8c4a6451258bab7d29430fabb1b71a01298fd88edfb799",
+      "pretest_flags": "tail_drift",
+      "ambient_source": "recorded chamber with setpoint fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "Cycle_2",
+      "role": "ambient_bound",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-19-17_03.25 25degC_Cycle_2_Pan18650PF.mat",
+      "sha256": "9e716ba5040ead435bec2c3d382c87db1b8f7580ea262e2d8613bc109e3e67ea",
+      "pretest_flags": "tail_drift",
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-19-17_02.26 3406_Pause2.mat",
+      "constant_ambient_c": 25.64191,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "Cycle_4",
+      "role": "score_threshold",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-19-17_14.31 25degC_Cycle_4_Pan18650PF.mat",
+      "sha256": "5623114bb567a4afd9ffc5167a8d3961682d5d332030d070e735659c18082895",
+      "pretest_flags": null,
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-19-17_13.32 3406_Pause4.mat",
+      "constant_ambient_c": 25.61949,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 25,
+      "cycle": "UDDS",
+      "role": "evaluation",
+      "source": "data/raw/Panasonic_18650PF/Panasonic 18650PF Data/25degC/Drive cycles/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat",
+      "sha256": "cb9d830727474c17a8eb624bfd16bbf1f4c306c8d32f831ed58ccdb820f0376a",
+      "ambient_source": "data\\raw\\Panasonic_18650PF\\Panasonic 18650PF Data\\25degC\\Charges and Pauses\\03-20-17_23.30 3416_Pause3.mat",
+      "constant_ambient_c": 25.6307,
+      "frozen_offset_c": 0.0
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "UDDS",
+      "role": "evaluation",
+      "source": "data/raw/Panasonic_18650PF/10degC/Drive Cycles/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat",
+      "sha256": "971ac1c69feeb81e1f469b6385044660df13cc200f78d204d26ef0f70a7f35bb",
+      "ambient_source": "setpoint_fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.5267700267973016
+    },
+    {
+      "temperature_c": 0,
+      "cycle": "UDDS",
+      "role": "evaluation",
+      "source": "data/raw/Panasonic_18650PF/0degC/Drive cycles/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat",
+      "sha256": "f43128fcacbd3f2c65955e02a0431be32addd1c0c847677cbe30e9d9054c6aa5",
+      "ambient_source": "setpoint_fallback",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.3314937550288355
+    },
+    {
+      "temperature_c": 10,
+      "cycle": "Trise_pause",
+      "role": "evaluation",
+      "source": "data/raw/Panasonic_18650PF/10degC Trise with pause/07-19-17_10.33 10degC_trise_Cycle_1to4_w_pauses_Pan18650PF.mat",
+      "sha256": "45333fa8cc72e5a06ee30d55cd11fe2e0b06e56d61ee2b9af64c923e5669d81f",
+      "ambient_source": "measured",
+      "constant_ambient_c": null,
+      "frozen_offset_c": 0.0
+    }
+  ]
+}

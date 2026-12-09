@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "reviewed_subset_rows_matched": 1540,
+  "representative_counterfactuals": 60,
+  "representative_scores_reproduce_full_run": true,
+  "thresholds_changed_during_analysis": false,
+  "counterfactuals_are_offline_only": true,
+  "online_rerun": false
+}
