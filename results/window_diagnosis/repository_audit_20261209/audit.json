@@ -1,0 +1,39 @@
+{
+  "checked_commit": "8edc73b2731cbc335d348ff5d3b943c3166ad166",
+  "remote_main_confirmed_at_start": "8edc73b2731cbc335d348ff5d3b943c3166ad166",
+  "checks": {
+    "thermal_unique_trial_keys": true,
+    "voltage_unique_trial_keys": true,
+    "manifest_unique_keys": true,
+    "no_closed_interval_overlap_including_calibration": true,
+    "thermal_summary_162_rows_recomputed": true,
+    "healthy_denominators_not_multiplied_by_fault_amplitudes": true,
+    "baseline_comparison_324_rows_recomputed": true,
+    "thermal_voltage_same_trial_keys": true,
+    "run_code_model_covariance_and_R4_inputs_match": true,
+    "figure_inputs_and_renderer_match": true,
+    "frozen_numerical_and_code_files_unchanged": true,
+    "no_raw_or_cache_files_tracked": true,
+    "no_unresolved_document_conflict_markers": true
+  },
+  "score_rows": {
+    "thermal": 13824,
+    "voltage": 6912
+  },
+  "physical_evaluation_windows": 128,
+  "frozen_documentation_changed": [
+    "START_HERE.md",
+    "REVIEW_FOR_SUPERVISOR.md"
+  ],
+  "tests_passed": 20,
+  "not_checked": [
+    "Full experiment regeneration in a newly installed environment",
+    "Real short-circuit performance or cross-cell generalization",
+    "Historical protocol tables are retained, not revalidated as current results"
+  ],
+  "local_documentation_fixes": [
+    "results/README.md latest protocol corrected",
+    "START_HERE.md warns that tools/project.py and CODE_VERSION.json refer to historical checks",
+    "REVIEW_FOR_SUPERVISOR.md current writing decision clarified"
+  ]
+}

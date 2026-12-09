@@ -1,5 +1,7 @@
 # 项目工作入口
 
+注意：`tools/project.py status/verify`及`CODE_VERSION.json`仍服务于12月7日和更早检查点，不是R1—R4新版结果验收入口；不能把它们的旧版输出当作当前论文数字。新版结果以本页R1/R2、R3/R4报告为准。
+
 12月9日已建立[数值文件冻结清单](results/window_diagnosis/numerical_freeze_20261209/manifest.json)，并保存[中文结论草稿](paper/conclusion_zh_20261209.md)。源码与参数换行恢复为R1—R4运行时字节，11项检查通过。清单记录的是建立时的本地状态；后续导航文档可更新，数值结果须另行核对。新环境完整复现、最终投稿图表尚未完成。
 
 ## 12月8日修订方案：R1—R4计算结果

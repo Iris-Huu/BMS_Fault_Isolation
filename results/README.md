@@ -1,5 +1,16 @@
 # 当前与历史结果
 
+## 当前正式计算结果：12月8日新协议
+
+- [R1/R2报告](window_diagnosis/required_revision_20261208/R1_R2_REVIEW.md)：不重叠窗口、统一标定、配对评价与逐窗预测。
+- [R3/R4报告](window_diagnosis/design_voltage_revision_20261208/R3_R4_REVIEW.md)：先验设计预算、完整KL对照与同窗电压基线。
+- [审阅图](window_diagnosis/revision_figures_20261208/README.md)、[数值冻结清单](window_diagnosis/numerical_freeze_20261209/manifest.json)。审阅图尚非最终投稿排图。
+- 128个按窗长计的评价窗口中127个可正式判决；不同窗长、幅值和环境界复用同一电芯记录，不能合并当作独立重复。
+
+以下全部是12月7日及更早的历史导航。“图1—6”“main”和“全量”等命名来自当时协议，不代表12月8日新方案的最终论文图表。旧表可以追溯，不能用于替换新版统计。
+
+## 历史导航（截至12月7日）
+
 最新窗口结果与图1/5/6：`window_diagnosis/full_repair_20261207/`，报告为`FULL_REVIEW.md`。当前图6已匹配MSO1温度协方差与标定环境界，并分别报告名义KL、实际GLR的Gaussian参照、注入经验边界。
 
 `window_diagnosis/main/`是修复前保留的实验记录，下表和其freeze_review用于追溯；当前性能和结论应读取全量目录。小批复核保留在`pilot_repair_20261207/`。
