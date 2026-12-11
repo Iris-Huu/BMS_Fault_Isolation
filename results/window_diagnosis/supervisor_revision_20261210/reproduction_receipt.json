@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "same_environment": true,
+  "fresh_environment": false,
+  "fault_injection_rerun": false,
+  "healthy_template_arrays_exact": 1480,
+  "files": {
+    "healthy_template_manifest.csv": {
+      "rows": 148,
+      "dataframe_exact": true,
+      "byte_identical": true
+    },
+    "calibration_windows.csv": {
+      "rows": 888,
+      "dataframe_exact": true,
+      "byte_identical": true
+    },
+    "calibration_summary.csv": {
+      "rows": 72,
+      "dataframe_exact": true,
+      "byte_identical": true
+    },
+    "scores.csv": {
+      "rows": 13824,
+      "dataframe_exact": true,
+      "byte_identical": true
+    },
+    "voltage_scores.csv": {
+      "rows": 6912,
+      "dataframe_exact": true,
+      "byte_identical": true
+    }
+  }
+}

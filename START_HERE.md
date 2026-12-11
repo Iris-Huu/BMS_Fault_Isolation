@@ -1,5 +1,18 @@
 # 项目工作入口
 
+## 最新入口：12月10日老师反馈修订
+
+请先读[最新报告](results/window_diagnosis/supervisor_revision_20261210/SUPERVISOR_REVIEW.md)和[R5结构结果](results/window_diagnosis/supervisor_revision_20261210/r5/R5_REVIEW.md)。主结果包括`performance.csv`、`healthy_false_isc.csv`、`engineering_precision_summary.csv`和`prior_vs_empirical_r50.csv`。阈值按环境正端点Gaussian零假设重标；工程表使用热响应形状分辨率。R2同窗背景一致率仅作闭式核对，不是独立预测验证。
+
+```bash
+python -B experiments/recalibrate_saved_revision.py --output results/window_diagnosis/supervisor_reproduction
+python -B experiments/run_structural_variants.py --output results/window_diagnosis/supervisor_reproduction/r5
+python -B tools/finalize_supervisor_revision.py --output results/window_diagnosis/supervisor_reproduction
+python -B -m unittest tests.check_supervisor_revision tests.check_required_revision tests.check_design_baseline tests.check_window_repair
+```
+
+上述流程重建健康标定模板，不重跑故障注入。需要原始MAT及既有R1—R4分数/灵敏度文件。R6不做。下文为12月9日及更早历史，旧阈值和20/22等统计不再作为当前论文数字。
+
 注意：`tools/project.py status/verify`及`CODE_VERSION.json`仍服务于12月7日和更早检查点，不是R1—R4新版结果验收入口；不能把它们的旧版输出当作当前论文数字。新版结果以本页R1/R2、R3/R4报告为准。
 
 12月9日已建立[数值文件冻结清单](results/window_diagnosis/numerical_freeze_20261209/manifest.json)，并保存[中文结论草稿](paper/conclusion_zh_20261209.md)。源码与参数换行恢复为R1—R4运行时字节，11项检查通过。清单记录的是建立时的本地状态；后续导航文档可更新，数值结果须另行核对。新环境完整复现、最终投稿图表尚未完成。

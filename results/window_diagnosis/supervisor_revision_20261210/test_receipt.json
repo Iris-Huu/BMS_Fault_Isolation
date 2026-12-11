@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Users/wyn/miniforge3/envs/bms/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "tests.check_supervisor_revision",
+    "tests.check_required_revision",
+    "tests.check_design_baseline",
+    "tests.check_window_repair"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.188s\n\nOK\n"
+}

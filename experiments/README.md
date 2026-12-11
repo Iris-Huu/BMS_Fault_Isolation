@@ -1,5 +1,7 @@
 # 实验入口导航
 
+最新老师反馈修订采用`recalibrate_saved_revision.py --output 新目录`（仅健康模板与阈值重标）、`run_structural_variants.py --output 新目录/r5`（R5）和`../tools/finalize_supervisor_revision.py --output 新目录`（汇总/审计/图表）。参考结果见`results/window_diagnosis/supervisor_revision_20261210/SUPERVISOR_REVIEW.md`。不重跑注入，旧入口保留作历史复现；R6不执行。
+
 最新全量窗口结果见`results/window_diagnosis/full_repair_20261207/FULL_REVIEW.md`。完整复现命令见根目录START_HERE.md；依次运行主窗口实验、汇总、`tools/close_window_experiments.py`。本次不加`--paper`，不重跑在线检测。各入口默认位置仍沿用原设置，运行时应显式指定`--output`。
 
 

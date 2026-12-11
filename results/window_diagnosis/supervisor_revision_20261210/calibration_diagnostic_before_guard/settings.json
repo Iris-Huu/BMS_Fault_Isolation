@@ -1,0 +1,58 @@
+{
+  "completed": true,
+  "created_utc": "2026-12-10T22:26:23.865608+00:00",
+  "old_thermal": "results/window_diagnosis/required_revision_20261208",
+  "old_voltage": "results/window_diagnosis/design_voltage_revision_20261208",
+  "calibration": "Healthy-only Gaussian null centered at +Delta. Voltage uses max of healthy fitted bias and zero-bias centers. Max empirical q99, endpoint Gaussian q99, analytic one-sided 5.411894431 floor.",
+  "samples_per_null": 262144,
+  "seed": 20261210,
+  "null_uncertainty": "Quantiles are numerical Gaussian-model calibration, not a guarantee of real-world 1% false alarms. Independent ambient-grid checks are reported separately.",
+  "fault_injection_rerun": false,
+  "old_files_sha256": {
+    "results/window_diagnosis/required_revision_20261208/coverage.csv": "4947c379dcd24e2217139f2e04467755c37831e206755ade328c81204218838e",
+    "results/window_diagnosis/required_revision_20261208/audit.json": "55ecfb18a3066482f355fc1d727d0e592e0053aab8aa56ecfa19c052ea2f23bb",
+    "results/window_diagnosis/required_revision_20261208/settings.json": "dc544385c99f645dfdd483b94364ae14a4b02f0546bfaf4ededfc44c5d5a3259",
+    "results/window_diagnosis/required_revision_20261208/R1_R2_REVIEW.md": "8c4387db84e7d6e0b1af60cc1bc0f6b4557741945239cc0cd104204c83e71ccb",
+    "results/window_diagnosis/required_revision_20261208/performance_by_condition.csv": "0e08ebf0ac609080e5f49db9ebced64bb625a0e33bc98660663a7afbd7348034",
+    "results/window_diagnosis/required_revision_20261208/prior_predictions.csv": "9d2e59ba0b95f9f7b7284e1b7218045b51360c693e51e49fa5c81fc2a2ca1a07",
+    "results/window_diagnosis/required_revision_20261208/review_receipt.json": "350eccdb27467f337321ffdd1ac4bd68699f2c003469ecbddbeeef10bd179a48",
+    "results/window_diagnosis/required_revision_20261208/scores.csv": "e42a0a75a06141f92e10b969b5514a81ed21d5c40b58a7660ff871be0467da49",
+    "results/window_diagnosis/required_revision_20261208/calibration_windows.csv": "3156c2f8cd8034dc7cd37678503d12ea4536df34872b757c671e8ca4b1d3a6a9",
+    "results/window_diagnosis/required_revision_20261208/prediction_confusion.csv": "2587dd50ea1d3a8ad70f0cfd1ce37975f14c97b545dbc11b9443b296c3ad2bff",
+    "results/window_diagnosis/required_revision_20261208/calibration_summary.csv": "6feaccd63630e5b2909f39fda0b3d7d26edced4385e76a6cb2bece997d04a535",
+    "results/window_diagnosis/required_revision_20261208/prediction_agreement.csv": "9b890d32771a86bab243de0d1a1ca2c916ff6fde28e44b404d6d0f14080044ba",
+    "results/window_diagnosis/required_revision_20261208/run_receipt.json": "55ecfb18a3066482f355fc1d727d0e592e0053aab8aa56ecfa19c052ea2f23bb",
+    "results/window_diagnosis/required_revision_20261208/performance_by_window.csv": "27a2a406b392581aaac1e41b7125d2714caae4b5acd8cc7efcb33b0575422b69",
+    "results/window_diagnosis/required_revision_20261208/healthy_specificity.csv": "bf44e660c2619d99a0c0f84fa49a6f6c78574fd1661b9454b47b08b597e0e745",
+    "results/window_diagnosis/required_revision_20261208/numerical_readback.csv": "da886ef60811f779be63e0c51584a53b10efe1e0c03f36e91debc89835558665",
+    "results/window_diagnosis/required_revision_20261208/window_manifest.csv": "6cac481c9aee576d41a87014312fed13e308d526fbbf9b1de64cf905c932216a",
+    "results/window_diagnosis/design_voltage_revision_20261208/voltage_calibration_windows.csv": "387783496921912c24da0db4737e25f61ccc4866f1235fcf87cf06701b7df93a",
+    "results/window_diagnosis/design_voltage_revision_20261208/voltage_calibration_summary.csv": "9a88b12c4567bf365038edbd2719f794e864f97874cd8d8f60d31d4cfaf4faf3",
+    "results/window_diagnosis/design_voltage_revision_20261208/prior_boundary_windows.csv": "f71475de85196e2c61151da82e373b512746c8b0a68f17a6a11c6e4411b8966b",
+    "results/window_diagnosis/design_voltage_revision_20261208/settings.json": "6ef22912f4341036879700cb1cda539b245aa717c6d2976c4c09e442f91514f4",
+    "results/window_diagnosis/design_voltage_revision_20261208/matched_method_comparison.csv": "52e8cb488f484604cf16d9e0d3854262e55d51da1349e64790f435e99c7e87f5",
+    "results/window_diagnosis/design_voltage_revision_20261208/voltage_bias_false_isc.csv": "c924a8cf5d3f964e9f8d4a1a8e4959ae70a648405894dbcca8cc68b7cbb2afa0",
+    "results/window_diagnosis/design_voltage_revision_20261208/baseline_healthy_specificity.csv": "2942ab7e10c6a13393c113df90d0a9f276868c0ef936b14fd94f12a6fd382226",
+    "results/window_diagnosis/design_voltage_revision_20261208/R3_R4_REVIEW.md": "7984da2f147762488b92eeaf1a308f8823bc175cb7cfe1c5c401b12196406d9c",
+    "results/window_diagnosis/design_voltage_revision_20261208/independent_voltage_fit_readback.csv": "8f64312c6d46456e3dc4fcc7ab954c96995df5afdf6a77ef742005f8fc73ad43",
+    "results/window_diagnosis/design_voltage_revision_20261208/review_receipt.json": "3a88a83573c90d9a3e8cd66c28b65937933ee40791fad181b9f979f0021215a1",
+    "results/window_diagnosis/design_voltage_revision_20261208/baseline_comparison.csv": "7039435b316773be7ecf7fc252248deaff58e5739d030917de585216f95510c5",
+    "results/window_diagnosis/design_voltage_revision_20261208/engineering_precision_summary.csv": "a6b3f3d0c4368201b35ca0ba1e4a7ab299b7d2fe39f7bf780e4890e17f01898f",
+    "results/window_diagnosis/design_voltage_revision_20261208/engineering_precision_windows.csv": "71c6e4c3d124ec25c613616255f9637daac5536c8ac3480dbd024473f2e491b1",
+    "results/window_diagnosis/design_voltage_revision_20261208/run_receipt.json": "12eb91d5f37758ff9cdb7b1e9963e1458922179464c4e2fa45e4faa69189d729",
+    "results/window_diagnosis/design_voltage_revision_20261208/voltage_scores.csv": "140a27432c4e9eb95257550df8276c471caaadc17ef674dcb91dbe75b8f92ad7"
+  },
+  "model_sha256": {
+    "0": "deb7a3b8cf488a23cfd09c4eb8b503af675bc8d21b398df413d593689dfd3f6a",
+    "10": "8fcbb0962e0227831b880c37923750c2c36c4fc71d518698f2b6567fc669cfde",
+    "25": "cf3be812130fedc011f2512f97acf8e6fb9f1cd7370ea2f4ac0cb811e2be36fe"
+  },
+  "covariance_sha256": {
+    "0": "bdb74ef38b5125342b2b25c9edc9bf103c723ae71e845faa23c5426f643890a1",
+    "10": "f30ab87a03b6a91fbe37546aaf119321ab7c44efe8df011e29a2ab32e3399e8a",
+    "25": "3c02264f6a34a1c320c4f44c47652f6a01e3fd0ad6b106f534989ae8ea4b154c"
+  },
+  "code_sha256": {
+    "experiments/recalibrate_saved_revision.py": "1b2342ce49cf57622d5b9cea24fc81d5636daf253e80c5adf90bcee55b4237ca"
+  }
+}

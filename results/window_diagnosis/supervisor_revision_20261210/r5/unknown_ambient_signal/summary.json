@@ -1,0 +1,181 @@
+{
+  "model": "unknown_ambient_signal",
+  "fault_names": [
+    "f_i",
+    "f_v",
+    "f_isc",
+    "f_Q",
+    "f_R",
+    "f_T"
+  ],
+  "equation_count": 14,
+  "unknown_count": 13,
+  "known_signals": [
+    "y_i",
+    "y_v",
+    "y_T"
+  ],
+  "unknowns": [
+    "I_cell",
+    "i",
+    "i_s",
+    "v",
+    "SOC",
+    "dSOC",
+    "v1",
+    "dv1",
+    "v2",
+    "dv2",
+    "T",
+    "dT",
+    "T_amb"
+  ],
+  "detectable": [
+    "f_i",
+    "f_v",
+    "f_isc",
+    "f_Q",
+    "f_R"
+  ],
+  "not_detectable": [
+    "f_T"
+  ],
+  "mso_count": 1,
+  "mixed_matrix": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "integral_matrix": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "dm": {
+    "row_permutation": [
+      11,
+      13,
+      12,
+      0,
+      6,
+      1,
+      5,
+      8,
+      2,
+      3,
+      9,
+      4,
+      10,
+      7
+    ],
+    "column_permutation": [
+      12,
+      11,
+      10,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "underdetermined_equations": 0,
+    "just_determined_equations": 3,
+    "overdetermined_equations": 11
+  },
+  "faults_occur_once": true
+}

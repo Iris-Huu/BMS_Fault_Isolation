@@ -1,0 +1,252 @@
+[
+  {
+    "equations": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      7,
+      3,
+      4,
+      5,
+      9,
+      10,
+      2,
+      8,
+      1
+    ],
+    "relations": [
+      "Eq(Cth*dT - I_cell*(-v + OCV(SOC)) + hA*(T - T_amb) - i_s*v, 0)",
+      "Eq(-T - f_T + y_T, 0)",
+      "['dT', 'T', 'diff']",
+      "Eq(dT_amb, 0)",
+      "['dT_amb', 'T_amb', 'diff']",
+      "Eq(-f_v - v + y_v, 0)",
+      "Eq(dv1 - I_cell/C1 + v1/(C1*R1), 0)",
+      "Eq(dv2 - I_cell/C2 + v2/(C2*R2), 0)",
+      "Eq(I_cell*R0*(f_R + 1) + v + v1 + v2 - OCV(SOC), 0)",
+      "['dv1', 'v1', 'diff']",
+      "['dv2', 'v2', 'diff']",
+      "Eq(I_cell/(3600*Q*(1 - f_Q)) + dSOC, 0)",
+      "['dSOC', 'SOC', 'diff']",
+      "Eq(-f_isc*v + i_s, 0)"
+    ],
+    "fault_signature": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "low_index": true
+  },
+  {
+    "equations": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      7,
+      3,
+      4,
+      5,
+      9,
+      10,
+      2,
+      8,
+      0,
+      6
+    ],
+    "relations": [
+      "Eq(Cth*dT - I_cell*(-v + OCV(SOC)) + hA*(T - T_amb) - i_s*v, 0)",
+      "Eq(-T - f_T + y_T, 0)",
+      "['dT', 'T', 'diff']",
+      "Eq(dT_amb, 0)",
+      "['dT_amb', 'T_amb', 'diff']",
+      "Eq(-f_v - v + y_v, 0)",
+      "Eq(dv1 - I_cell/C1 + v1/(C1*R1), 0)",
+      "Eq(dv2 - I_cell/C2 + v2/(C2*R2), 0)",
+      "Eq(I_cell*R0*(f_R + 1) + v + v1 + v2 - OCV(SOC), 0)",
+      "['dv1', 'v1', 'diff']",
+      "['dv2', 'v2', 'diff']",
+      "Eq(I_cell/(3600*Q*(1 - f_Q)) + dSOC, 0)",
+      "['dSOC', 'SOC', 'diff']",
+      "Eq(I_cell - i - i_s, 0)",
+      "Eq(-f_i - i + y_i, 0)"
+    ],
+    "fault_signature": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "low_index": true
+  },
+  {
+    "equations": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      7,
+      3,
+      4,
+      5,
+      9,
+      10,
+      1,
+      0,
+      6
+    ],
+    "relations": [
+      "Eq(Cth*dT - I_cell*(-v + OCV(SOC)) + hA*(T - T_amb) - i_s*v, 0)",
+      "Eq(-T - f_T + y_T, 0)",
+      "['dT', 'T', 'diff']",
+      "Eq(dT_amb, 0)",
+      "['dT_amb', 'T_amb', 'diff']",
+      "Eq(-f_v - v + y_v, 0)",
+      "Eq(dv1 - I_cell/C1 + v1/(C1*R1), 0)",
+      "Eq(dv2 - I_cell/C2 + v2/(C2*R2), 0)",
+      "Eq(I_cell*R0*(f_R + 1) + v + v1 + v2 - OCV(SOC), 0)",
+      "['dv1', 'v1', 'diff']",
+      "['dv2', 'v2', 'diff']",
+      "Eq(-f_isc*v + i_s, 0)",
+      "Eq(I_cell - i - i_s, 0)",
+      "Eq(-f_i - i + y_i, 0)"
+    ],
+    "fault_signature": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "low_index": true
+  },
+  {
+    "equations": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      7,
+      2,
+      8,
+      1,
+      0,
+      6
+    ],
+    "relations": [
+      "Eq(Cth*dT - I_cell*(-v + OCV(SOC)) + hA*(T - T_amb) - i_s*v, 0)",
+      "Eq(-T - f_T + y_T, 0)",
+      "['dT', 'T', 'diff']",
+      "Eq(dT_amb, 0)",
+      "['dT_amb', 'T_amb', 'diff']",
+      "Eq(-f_v - v + y_v, 0)",
+      "Eq(I_cell/(3600*Q*(1 - f_Q)) + dSOC, 0)",
+      "['dSOC', 'SOC', 'diff']",
+      "Eq(-f_isc*v + i_s, 0)",
+      "Eq(I_cell - i - i_s, 0)",
+      "Eq(-f_i - i + y_i, 0)"
+    ],
+    "fault_signature": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "low_index": true
+  },
+  {
+    "equations": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      3,
+      4,
+      5,
+      9,
+      10,
+      2,
+      8,
+      1,
+      0,
+      6
+    ],
+    "relations": [
+      "Eq(Cth*dT - I_cell*(-v + OCV(SOC)) + hA*(T - T_amb) - i_s*v, 0)",
+      "Eq(-T - f_T + y_T, 0)",
+      "['dT', 'T', 'diff']",
+      "Eq(dT_amb, 0)",
+      "['dT_amb', 'T_amb', 'diff']",
+      "Eq(dv1 - I_cell/C1 + v1/(C1*R1), 0)",
+      "Eq(dv2 - I_cell/C2 + v2/(C2*R2), 0)",
+      "Eq(I_cell*R0*(f_R + 1) + v + v1 + v2 - OCV(SOC), 0)",
+      "['dv1', 'v1', 'diff']",
+      "['dv2', 'v2', 'diff']",
+      "Eq(I_cell/(3600*Q*(1 - f_Q)) + dSOC, 0)",
+      "['dSOC', 'SOC', 'diff']",
+      "Eq(-f_isc*v + i_s, 0)",
+      "Eq(I_cell - i - i_s, 0)",
+      "Eq(-f_i - i + y_i, 0)"
+    ],
+    "fault_signature": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "low_index": true
+  },
+  {
+    "equations": [
+      7,
+      3,
+      4,
+      5,
+      9,
+      10,
+      2,
+      8,
+      1,
+      0,
+      6
+    ],
+    "relations": [
+      "Eq(-f_v - v + y_v, 0)",
+      "Eq(dv1 - I_cell/C1 + v1/(C1*R1), 0)",
+      "Eq(dv2 - I_cell/C2 + v2/(C2*R2), 0)",
+      "Eq(I_cell*R0*(f_R + 1) + v + v1 + v2 - OCV(SOC), 0)",
+      "['dv1', 'v1', 'diff']",
+      "['dv2', 'v2', 'diff']",
+      "Eq(I_cell/(3600*Q*(1 - f_Q)) + dSOC, 0)",
+      "['dSOC', 'SOC', 'diff']",
+      "Eq(-f_isc*v + i_s, 0)",
+      "Eq(I_cell - i - i_s, 0)",
+      "Eq(-f_i - i + y_i, 0)"
+    ],
+    "fault_signature": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "low_index": true
+  }
+]

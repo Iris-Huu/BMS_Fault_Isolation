@@ -1,6 +1,12 @@
 # 当前与历史结果
 
-## 当前正式计算结果：12月8日新协议
+## 当前结果：12月10日老师反馈修订
+
+入口：[最新报告](window_diagnosis/supervisor_revision_20261210/SUPERVISOR_REVIEW.md)。目录`supervisor_revision_20261210/`保存重标阈值、重新判决、形状工程预算、闭式核对、先验/经验50%边界、分域比较、零假设检查和R5输出；R6不做。旧注入分数、窗口、模型与协方差不改。
+
+下面12月8日与12月9日结果均为旧阈值基线，仅追溯，不再作为当前性能。新版主表明确区分Gaussian名义功效设计、约50%GLR转折和半合成注入经验表现。
+
+## 历史计算结果：12月8日新协议
 
 - [R1/R2报告](window_diagnosis/required_revision_20261208/R1_R2_REVIEW.md)：不重叠窗口、统一标定、配对评价与逐窗预测。
 - [R3/R4报告](window_diagnosis/design_voltage_revision_20261208/R3_R4_REVIEW.md)：先验设计预算、完整KL对照与同窗电压基线。

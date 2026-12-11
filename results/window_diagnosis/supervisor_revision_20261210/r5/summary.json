@@ -1,0 +1,891 @@
+{
+  "toolbox_version": "0.12.5",
+  "models": {
+    "nonthermal": {
+      "model": "nonthermal",
+      "fault_names": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R"
+      ],
+      "equation_count": 11,
+      "unknown_count": 10,
+      "known_signals": [
+        "y_i",
+        "y_v"
+      ],
+      "unknowns": [
+        "I_cell",
+        "i",
+        "i_s",
+        "v",
+        "SOC",
+        "dSOC",
+        "v1",
+        "dv1",
+        "v2",
+        "dv2"
+      ],
+      "detectable": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R"
+      ],
+      "not_detectable": [],
+      "mso_count": 1,
+      "mixed_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "integral_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "dm": {
+        "row_permutation": [
+          0,
+          6,
+          1,
+          5,
+          8,
+          2,
+          3,
+          9,
+          4,
+          10,
+          7
+        ],
+        "column_permutation": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "underdetermined_equations": 0,
+        "just_determined_equations": 0,
+        "overdetermined_equations": 11
+      },
+      "faults_occur_once": true,
+      "target_pair_isolable_mixed": false,
+      "target_pair_isolable_integral": false,
+      "equations_minus_unknowns": 1
+    },
+    "temperature_measurement_only": {
+      "model": "temperature_measurement_only",
+      "fault_names": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "equation_count": 12,
+      "unknown_count": 11,
+      "known_signals": [
+        "y_i",
+        "y_v",
+        "y_T"
+      ],
+      "unknowns": [
+        "I_cell",
+        "i",
+        "i_s",
+        "v",
+        "SOC",
+        "dSOC",
+        "v1",
+        "dv1",
+        "v2",
+        "dv2",
+        "T"
+      ],
+      "detectable": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R"
+      ],
+      "not_detectable": [
+        "f_T"
+      ],
+      "mso_count": 1,
+      "mixed_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "integral_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "dm": {
+        "row_permutation": [
+          11,
+          0,
+          6,
+          1,
+          5,
+          8,
+          2,
+          3,
+          9,
+          4,
+          10,
+          7
+        ],
+        "column_permutation": [
+          10,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "underdetermined_equations": 0,
+        "just_determined_equations": 1,
+        "overdetermined_equations": 11
+      },
+      "faults_occur_once": true,
+      "target_pair_isolable_mixed": false,
+      "target_pair_isolable_integral": false,
+      "equations_minus_unknowns": 1
+    },
+    "known_ambient": {
+      "model": "known_ambient",
+      "fault_names": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "equation_count": 14,
+      "unknown_count": 12,
+      "known_signals": [
+        "y_i",
+        "y_v",
+        "T_amb",
+        "y_T"
+      ],
+      "unknowns": [
+        "I_cell",
+        "i",
+        "i_s",
+        "v",
+        "SOC",
+        "dSOC",
+        "v1",
+        "dv1",
+        "v2",
+        "dv2",
+        "T",
+        "dT"
+      ],
+      "detectable": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "not_detectable": [],
+      "mso_count": 6,
+      "mixed_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "integral_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "dm": {
+        "row_permutation": [
+          0,
+          6,
+          1,
+          5,
+          8,
+          2,
+          3,
+          9,
+          4,
+          10,
+          11,
+          13,
+          7,
+          12
+        ],
+        "column_permutation": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "underdetermined_equations": 0,
+        "just_determined_equations": 0,
+        "overdetermined_equations": 14
+      },
+      "faults_occur_once": true,
+      "target_pair_isolable_mixed": true,
+      "target_pair_isolable_integral": true,
+      "equations_minus_unknowns": 2
+    },
+    "unknown_ambient_signal": {
+      "model": "unknown_ambient_signal",
+      "fault_names": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "equation_count": 14,
+      "unknown_count": 13,
+      "known_signals": [
+        "y_i",
+        "y_v",
+        "y_T"
+      ],
+      "unknowns": [
+        "I_cell",
+        "i",
+        "i_s",
+        "v",
+        "SOC",
+        "dSOC",
+        "v1",
+        "dv1",
+        "v2",
+        "dv2",
+        "T",
+        "dT",
+        "T_amb"
+      ],
+      "detectable": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R"
+      ],
+      "not_detectable": [
+        "f_T"
+      ],
+      "mso_count": 1,
+      "mixed_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "integral_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "dm": {
+        "row_permutation": [
+          11,
+          13,
+          12,
+          0,
+          6,
+          1,
+          5,
+          8,
+          2,
+          3,
+          9,
+          4,
+          10,
+          7
+        ],
+        "column_permutation": [
+          12,
+          11,
+          10,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "underdetermined_equations": 0,
+        "just_determined_equations": 3,
+        "overdetermined_equations": 11
+      },
+      "faults_occur_once": true,
+      "target_pair_isolable_mixed": false,
+      "target_pair_isolable_integral": false,
+      "equations_minus_unknowns": 1
+    },
+    "unknown_ambient_constant": {
+      "model": "unknown_ambient_constant",
+      "fault_names": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "equation_count": 16,
+      "unknown_count": 14,
+      "known_signals": [
+        "y_i",
+        "y_v",
+        "y_T"
+      ],
+      "unknowns": [
+        "I_cell",
+        "i",
+        "i_s",
+        "v",
+        "SOC",
+        "dSOC",
+        "v1",
+        "dv1",
+        "v2",
+        "dv2",
+        "T",
+        "dT",
+        "T_amb",
+        "dT_amb"
+      ],
+      "detectable": [
+        "f_i",
+        "f_v",
+        "f_isc",
+        "f_Q",
+        "f_R",
+        "f_T"
+      ],
+      "not_detectable": [],
+      "mso_count": 6,
+      "mixed_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "integral_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "dm": {
+        "row_permutation": [
+          0,
+          6,
+          1,
+          5,
+          8,
+          2,
+          3,
+          9,
+          4,
+          10,
+          11,
+          13,
+          15,
+          14,
+          7,
+          12
+        ],
+        "column_permutation": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "underdetermined_equations": 0,
+        "just_determined_equations": 0,
+        "overdetermined_equations": 16
+      },
+      "faults_occur_once": true,
+      "target_pair_isolable_mixed": true,
+      "target_pair_isolable_integral": true,
+      "equations_minus_unknowns": 2
+    }
+  },
+  "scope": "Constant-parameter structural reference. Unknown constant ambient uses dTamb=0 and a differential constraint; no noise/fault magnitude assumptions.",
+  "rest_thermal_collinearity_identity": true,
+  "rest_identity_scope": "Constant voltage, constant heat and lumped thermal channel only; not an exact identity for all electrical dynamics.",
+  "numerical_model_unchanged_sha256": "2a13df8daae851463ca40f836a001c33a96df83ee944c289a8bdf76a945cc9d8",
+  "code_sha256": {
+    "experiments/run_structural_variants.py": "2186d700de66c6d081f0af085d753b6ad19ed343a2e62b8c6811659040d508fc",
+    "src/structural_variants.py": "54ce024c9375943f0d69d1affa80a101ce365af377b0e9f54fba02b7f69d0c60",
+    "src/structural_model.py": "3b43ac1160f035285f91013996d5bd8f7c54532acd2f8cf8f970689aaf8772f9",
+    "src/structural.py": "85db796a032b47e3cce4f1e003cb6f5586fb87cc9f3cfcd861517626efb9da1e"
+  }
+}

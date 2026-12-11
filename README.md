@@ -1,6 +1,14 @@
 # BMS 电流偏置与内短路故障可隔离性研究
 
-## 当前数值基线：2026年12月9日
+## 当前实验版本：老师反馈修订（2026年12月10日）
+
+- 当前论文数值入口为[最新修订报告](results/window_diagnosis/supervisor_revision_20261210/SUPERVISOR_REVIEW.md)：环境正端点零假设重标阈值、已有分数重新判决、形状分辨率工程表、先验/经验50%边界及静置/驾驶分组。
+- [R5结构条件](results/window_diagnosis/supervisor_revision_20261210/r5/R5_REVIEW.md)已补；R6按老师要求不执行。预测与故障注入同模型的局限保留。
+- 本轮不重跑故障注入，不修改model-v1或Cycle3协方差。下面12月9日及更早的数字和冻结记录保留为历史，不能作为新版论文性能。
+- 复现入口：`experiments/recalibrate_saved_revision.py`、`experiments/run_structural_variants.py`、`tools/finalize_supervisor_revision.py`，均显式指定新输出目录。
+- 本地[冻结清单](results/window_diagnosis/supervisor_revision_20261210/freeze_manifest.json)已保存并校验。当前应用权限禁止创建`.git/index.lock`，尚未提交/打tag/上传；审阅后可在自己的终端运行`bash tools/publish_supervisor_revision.sh`完成Git操作，不重算实验。预定tag为`bms-supervisor-20261210`。
+
+## 历史数值基线：2026年12月9日
 
 - 12月8日新协议的R1—R4计算与核查已完成：[R1/R2](results/window_diagnosis/required_revision_20261208/R1_R2_REVIEW.md)、[R3/R4](results/window_diagnosis/design_voltage_revision_20261208/R3_R4_REVIEW.md)。128个按窗长计的评价窗口中127个具备健康阈值。
 - [数值文件冻结清单](results/window_diagnosis/numerical_freeze_20261209/manifest.json)记录本地基线；11项检查通过。新环境完整复现、最终论文排图排表尚未完成；R5/R6未执行。
