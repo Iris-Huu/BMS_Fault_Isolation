@@ -13,7 +13,7 @@
   "files_git_blob_sha1": {
     ".gitattributes": "14079dee16a508e068be857f9be6cbafe3fc8be2",
     ".gitignore": "93de0e21141409ae6492204370c5cf21b928cb2f",
-    "README.md": "7e9d95f5f2d3cb4d79611fd5a6107e23fe5e5ad6",
+    "README.md": "d6978f27b1939ff9a1c1944e1a91ead60aa68544",
     "experiments/README.md": "c765f709fdd0fbee9cc09bf40a24c7d52fafc41d",
     "experiments/calibrate_ocv_25c.py": "8490aaf0e5c54461bf2a523100efb77fe6cee370",
     "experiments/comparisons/compare_entropy_heat.py": "9bb199cdc2ec0197b30ba8ea3d0f294bf8ed5c75",
