@@ -59,3 +59,6 @@ credentials*.json
 /results/week2/ocv_25c/discharge_soc.csv
 /results/week2/ocv_25c/fit_residuals.csv
 /results/week2/noise/**/empirical_rest_blocks.npz
+
+# Reproduction runs are local; keep the reviewed reference result directories.
+/results/window_diagnosis/*reproduction*/
