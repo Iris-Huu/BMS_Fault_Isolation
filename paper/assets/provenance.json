@@ -1,0 +1,37 @@
+{
+  "description": "Paper plotting inputs copied without recalculation. Figure numbers follow the current manuscript; older source filenames used different numbering. Receipt output paths retain their original names.",
+  "files": {
+    "Fig2_design_chart_origin.csv": {
+      "original_local_path": "results/paper_figures_revision_20261219/Fig2_design_chart_origin.csv",
+      "sha256": "0b5f13e74c281029157fd4576a43e06229f70c8faf1864ae046432d7d9e87aab"
+    },
+    "Fig2_design_chart_sources.json": {
+      "original_local_path": "results/paper_figures_revision_20261219/Fig2_design_chart_sources.json",
+      "sha256": "ba258f0534da13c1ede7f009ff470fd522a9b5e950ea65060530a1f5dd2e02f5"
+    },
+    "Fig3_10min_counts_and_CI.csv": {
+      "original_local_path": "results/paper_figures_origin_20261215/Fig1_10min_counts_and_CI.csv",
+      "sha256": "ac63810ca151dd4bbd41c8ce43240d67091c026f43db64f323b79aa038c20ab2"
+    },
+    "Fig3_30min_counts_and_CI.csv": {
+      "original_local_path": "results/paper_figures_origin_20261215/Fig1_30min_counts_and_CI.csv",
+      "sha256": "bf79aa4642cbb5bc9cebcc100fb5e88756bc5ff5ddb94f79dd9c3b2c6d9c0963"
+    },
+    "Fig3_60min_counts_and_CI.csv": {
+      "original_local_path": "results/paper_figures_origin_20261215/Fig1_60min_counts_and_CI.csv",
+      "sha256": "c9e309951464817860b05dae43bf9ab6a89813f61b1f420a596561115ebd4d95"
+    },
+    "Fig3_identification_sources.json": {
+      "original_local_path": "results/paper_figures_origin_20261215/source_receipt.json",
+      "sha256": "aa86735463f00713b07790e6bfca74f82a87ffae19438d040f5aad05364d5598"
+    },
+    "Fig3_boundary_sources.json": {
+      "original_local_path": "results/paper_figures_origin_20261215/Fig3_source_receipt.json",
+      "sha256": "b1fb0690061f7f74814cface45ae8acb60f2ffce3a43b85e3809f44e2184da73"
+    },
+    "Fig3_boundary_plot.csv": {
+      "original_local_path": "results/paper_figures_origin_20261215/Fig3_boundary_plot.csv",
+      "sha256": "34e760aadc0a4015c378138eaf4f2ae147127ab2e08b85e1b43d819c7ca6102e"
+    }
+  }
+}

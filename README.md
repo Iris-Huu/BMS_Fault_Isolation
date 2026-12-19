@@ -10,6 +10,8 @@
 
 ## 快速导航
 
+- **核对当前论文：** [论文图表、结果文件与代码对应清单](paper/PAPER_REVIEW.md)（含图2、图3绘图数据与来源记录）。
+
 - **先了解研究：** [问题背景](#1-研究什么问题) · [方法](#2-研究方法) · [主要结果](#3-目前得到什么结果)
 - **查看证据：** [完整结果报告](results/window_diagnosis/supervisor_revision_20261210/SUPERVISOR_REVIEW.md) · [结构条件](results/window_diagnosis/supervisor_revision_20261210/r5/R5_REVIEW.md) · [结果文件索引](results/README.md)
 - **使用代码：** [安装与检查](#5-安装与快速检查) · [数据与复现](#6-数据准备与实验复现) · [实验入口索引](experiments/README.md)

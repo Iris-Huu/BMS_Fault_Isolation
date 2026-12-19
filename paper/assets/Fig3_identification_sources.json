@@ -1,0 +1,17 @@
+{
+  "source": "results/window_diagnosis/supervisor_revision_20261210/performance.csv",
+  "source_sha256": "a67ebfed9d996f695804ddb29b747bd6850f403da16dd3e3ca6c536adca7fcfe",
+  "filter": {
+    "bound_c": 0.35,
+    "domain_group": "all"
+  },
+  "meaning": "Paired success: injected ISC alarm and no matched healthy alarm. Percent = 100*k/n. Stress changes temperature only. Confidence intervals are binomial reference intervals; windows are from one cell.",
+  "outputs": {
+    "Fig1_10min_counts_and_CI.csv": "ac63810ca151dd4bbd41c8ce43240d67091c026f43db64f323b79aa038c20ab2",
+    "Fig1_10min_plot.csv": "fb6bdd34adbf4092d49c39ed9f69a2d8a47148e4c2cec4d0463849dd4ca1dac5",
+    "Fig1_30min_counts_and_CI.csv": "bf79aa4642cbb5bc9cebcc100fb5e88756bc5ff5ddb94f79dd9c3b2c6d9c0963",
+    "Fig1_30min_plot.csv": "f621fd6476a2d2222dd136ad8c3fe60b81f233fad881b8a88ebc2cfbefdb9243",
+    "Fig1_60min_counts_and_CI.csv": "c9e309951464817860b05dae43bf9ab6a89813f61b1f420a596561115ebd4d95",
+    "Fig1_60min_plot.csv": "08c512d1916fea483b9be3fa6cb05ef6d239f6a1f0cbe78a73ad9c2cf6c12c1f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "temperature_C": 25,
+  "constant_voltage_V": 3.7,
+  "hA_W_K": 0.11472771087270028,
+  "kappa_C_ohm": 119.32601021901473,
+  "delta_shape_C": {
+    "600": 1.580261901929283,
+    "1800": 0.7731736288062246,
+    "3600": 0.508028089210088
+  },
+  "formula": "R_worst=kappa/(2*Delta_a+delta_shape); ceiling=kappa/(2*Delta_a)",
+  "ceiling_at_zero": "undefined; CSV cell left blank",
+  "source_files": {
+    "results/window_diagnosis/supervisor_revision_20261210/prior_kl_boundaries.csv": "0d19396455727c1d0c524354899333fabe0945308f045e16d41b8d241b2e404c",
+    "results/week3/preparation/model_v1/25C.json": "cf3be812130fedc011f2512f97acf8e6fb9f1cd7370ea2f4ac0cb811e2be36fe"
+  },
+  "existing_results_modified": false
+}

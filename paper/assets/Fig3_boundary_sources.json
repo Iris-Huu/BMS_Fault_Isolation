@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "results/window_diagnosis/supervisor_revision_20261210/prior_vs_empirical_r50.csv": "9e61d63be72cff5d19dc4f1bff3de645bc7624ab4f0c5e2990ccca02a2907d60",
+    "results/window_diagnosis/supervisor_revision_20261210/performance.csv": "a67ebfed9d996f695804ddb29b747bd6850f403da16dd3e3ca6c536adca7fcfe"
+  },
+  "filters": {
+    "method": "thermal",
+    "domain_group": "all",
+    "bound_c": 0.35
+  },
+  "empirical_checks": [
+    {
+      "window_s": 600,
+      "scenario": "benign",
+      "r50_ohm": 95.66666666666666,
+      "n": 99,
+      "bracket_ohm": [
+        70.0,
+        100.0
+      ]
+    },
+    {
+      "window_s": 600,
+      "scenario": "stress",
+      "r50_ohm": 77.75,
+      "n": 99,
+      "bracket_ohm": [
+        70.0,
+        100.0
+      ]
+    },
+    {
+      "window_s": 1800,
+      "scenario": "benign",
+      "r50_ohm": 140.0,
+      "n": 22,
+      "bracket_ohm": [
+        100.0,
+        150.0
+      ]
+    },
+    {
+      "window_s": 1800,
+      "scenario": "stress",
+      "r50_ohm": 97.27272727272728,
+      "n": 22,
+      "bracket_ohm": [
+        70.0,
+        100.0
+      ]
+    },
+    {
+      "window_s": 3600,
+      "scenario": "benign",
+      "r50_ohm": 150.0,
+      "n": 6,
+      "bracket_ohm": [
+        150.0,
+        150.0
+      ]
+    },
+    {
+      "window_s": 3600,
+      "scenario": "stress",
+      "r50_ohm": 100.0,
+      "n": 6,
+      "bracket_ohm": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "interpretation": "Prior curves are median conditional GLR transition boundaries across matched eligible windows, not 90% power engineering boundaries. Empirical R50 uses first 50% crossing with linear interpolation in resistance. Stress retains original background; it does not necessarily equal prior b0=-Delta. Shared base model means this is conditional comparison, not independent validation. Lines only guide the eye across tested durations.",
+  "output": "Fig3_boundary_plot.csv",
+  "output_sha256": "34e760aadc0a4015c378138eaf4f2ae147127ab2e08b85e1b43d819c7ca6102e"
+}
